@@ -37,7 +37,7 @@ test('task instructions use plain labels without work times or rejected phrases'
  const comparison=vm.runInContext('discourseComparisonPage()',c);
  assert.ok(comparison.includes('Was verbindet die drei Texte?'));
  assert.ok(!comparison.includes('Verbinde die Befunde zu Beziehungen'));
- assert.ok(read('app.js').includes("werkstatt:'vergleich',gegenprobe:'einwaende'"));
+ assert.ok(read('app.js').includes("werkstatt:'vergleich',gegenprobe:'vergleich'"));
 });
 test('the shared reading passages are packaged and loaded before task pages',()=>{
  const index=read('index.html');assert.ok(index.indexOf('task-texte.js?')<index.indexOf('lenz-kontext.js?'));
