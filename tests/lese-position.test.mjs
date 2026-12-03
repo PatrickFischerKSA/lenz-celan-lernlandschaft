@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
-function setup(stored=null){const saved=new Map(stored?[['durchs-gebirg-leseposition-v1',JSON.stringify(stored)]]:[]);const frames=[];const c=vm.createContext({localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v)},requestAnimationFrame:fn=>frames.push(fn)});vm.runInContext(['content.js','task-texte.js','lenz-kontext.js','celan-kontext.js','meridian-kontext.js','diskursvergleich.js','lese-position.js'].map(read).join('\n')+';this.valid=validReaderPosition;this.store=storeReaderPosition;this.target=readerReturnTarget;this.restore=restoreReaderPosition;this.addLinks=addReaderReturnLinks;this.capture=captureReaderPosition;',c);return {c,saved,frames};}
+function setup(stored=null,edited=null){const saved=new Map(stored?[['durchs-gebirg-leseposition-v1',JSON.stringify(stored)]]:[]);if(edited)saved.set('durchs-gebirg-letzte-aufgabe-v1',JSON.stringify(edited));const frames=[];const c=vm.createContext({localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v)},requestAnimationFrame:fn=>frames.push(fn)});vm.runInContext(['content.js','task-texte.js','lenz-kontext.js','celan-kontext.js','meridian-kontext.js','diskursvergleich.js','lese-position.js'].map(read).join('\n')+';this.valid=validReaderPosition;this.store=storeReaderPosition;this.target=readerReturnTarget;this.restore=restoreReaderPosition;this.addLinks=addReaderReturnLinks;this.capture=captureReaderPosition;this.taskFor=taskForField;this.rememberTask=rememberEditedTask;this.taskMarkup=lastTaskReturnMarkup;this.taskNavigation=handleTaskReturnNavigation;this.restoreTask=restoreEditedTask;',c);return {c,saved,frames};}
 const position=(reader='meridian')=>({reader,paragraph:78,offset:35,scrollTop:1245,windowY:860,width:620,font:23});
 test('reader positions are validated and stored separately from answers',()=>{
  const {c,saved}=setup();assert.equal(c.valid(position()),true);
@@ -46,4 +46,26 @@ test('late audio metadata does not undo scrolling after the text has been restor
  c.document={getElementById:id=>({'reader-panel':panel,'audio-gespraech':player}[id])};c.window={scrollTo:()=>{}};
  c.restore('gespraech');frames.shift()();assert.equal(panel.scrollTop,1245);panel.scrollTop=1600;
  metadata();frames.splice(0).forEach(fn=>fn());assert.equal(panel.scrollTop,1600);assert.equal(player.currentTime,256.56);
+});
+test('the reader links back to the edited task and ignores ordinary reading notes',()=>{
+ const {c,saved}=setup();c.window={scrollY:950};
+ assert.equal(c.taskMarkup(),'');c.rememberTask('lenzdiskurs4');
+ assert.ok(c.taskMarkup().includes('#lenz/kontext/aufgabe-pflicht'));
+ c.rememberTask('meridian');assert.ok(c.taskMarkup().includes('#lenz/kontext/aufgabe-pflicht'));
+ const stored=JSON.parse(saved.get('durchs-gebirg-letzte-aufgabe-v1'));
+ assert.deepEqual(stored,{field:'lenzdiskurs4',windowY:950});
+ assert.ok(setup(null,stored).c.taskMarkup().includes('#lenz/kontext/aufgabe-pflicht'));
+});
+test('task destinations are derived from known fields instead of stored URLs',()=>{
+ assert.equal(setup(null,{field:'unknown',windowY:1,href:'https://example.com'}).c.taskMarkup(),'');
+ const {c}=setup(null,{field:'meridiandiskurs5',windowY:1,href:'https://example.com'});
+ assert.ok(c.taskMarkup().includes('#meridian/kontext/aufgabe-begegnung'));assert.ok(!c.taskMarkup().includes('example.com'));
+ assert.equal(c.taskFor('diskursvergleich').href,'#spuren/diskursvergleich/vergleich');assert.equal(c.taskFor('celanherkunft').href,'#gespraech/herkunft/aufgabe');
+});
+test('returning to the task restores its position and leaves the answer untouched',()=>{
+ const {c,frames}=setup(null,{field:'lenzdiskurs4',windowY:950});let top=0,focused=false;
+ const field={value:'Meine vorhandene Antwort',focus:options=>{focused=options.preventScroll;}};
+ c.document={getElementById:id=>id==='j-lenzdiskurs4'?field:null};c.location={hash:'#lenz/kontext/aufgabe-pflicht'};c.window={scrollTo:options=>{top=options.top;}};
+ c.taskNavigation({target:{closest:()=>({hasAttribute:()=>true})}});c.restoreTask();frames.splice(0).forEach(fn=>fn());
+ assert.equal(top,950);assert.equal(focused,true);assert.equal(field.value,'Meine vorhandene Antwort');
 });

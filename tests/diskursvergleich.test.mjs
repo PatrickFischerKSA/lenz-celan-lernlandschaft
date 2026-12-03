@@ -48,7 +48,7 @@ test('comparison remains linked, packaged and reachable through former section l
  assert.ok(app.includes('Vergleichsaufgabe zu allen drei Werken'));
  assert.ok(read('index.html').includes('diskursvergleich.js?'));
  assert.ok(read('.github/workflows/pages.yml').split('\n').some(l=>l.trim().startsWith('cp ')&&l.split(/\s+/).includes('diskursvergleich.js')));
- for(const phrase of ['1778','1835','1959/1960','1960','nicht gleichgesetzt','Was spricht dafür?','Schreibe zum Schluss','keine kritische Edition'])assert.ok(html.includes(phrase),phrase);
+ for(const phrase of ['1778','1835','1959/1960','1960','nicht gleichgesetzt','Erkläre den Gegensatz','Schreibe zum Schluss','keine kritische Edition'])assert.ok(html.includes(phrase),phrase);
  for(const id of ['werkstatt','gegenprobe','einordnung','einwaende','notizen'])assert.ok(app.includes(id+":'vergleich'"));
 });
 test('the word count uses the single answer and restores after reloading',()=>{

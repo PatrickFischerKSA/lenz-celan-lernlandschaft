@@ -184,3 +184,5 @@
 .passage-task-links{display:block;margin-top:16px;padding-top:8px;border-top:1px solid var(--line)}.reader-panel .passage-task-links .passage-task-link{margin:6px 0;font:14px/1.5 var(--sans)}
 
 .context-article .reader-return{font:15px/1.6 var(--sans);margin:18px 0 0}.reader-return a{display:inline-block;padding:5px 0;text-underline-offset:3px}
+
+.reader-task-return{margin:12px 0;font:600 15px/1.5 var(--sans)}.reader-task-return a{display:inline-block;text-underline-offset:3px}.listening-sticky .reader-task-return{margin:5px 0 8px;font-size:14px}
