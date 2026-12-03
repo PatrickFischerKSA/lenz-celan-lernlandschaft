@@ -4,2191 +4,3147 @@
   "recordings": {
     "lenz": {
       "duration": 4200.071837,
-      "contentStart": 8.4,
+      "contentStart": 8.72,
       "contentEnd": 3753.0,
       "prefix": "L",
-      "paragraphs": 32,
+      "paragraphs": 26,
       "cues": [
         {
-          "start": 8.4,
-          "end": 26.56,
+          "start": 8.72,
+          "end": 21.88,
           "paragraph": 0,
           "from": 0,
-          "to": 223,
-          "match": 0.861
+          "to": 151,
+          "match": 0.875
         },
         {
-          "start": 26.56,
-          "end": 38.58,
+          "start": 21.88,
+          "end": 30.93,
           "paragraph": 0,
-          "from": 223,
-          "to": 427,
-          "match": 0.944
+          "from": 151,
+          "to": 290,
+          "match": 0.958
         },
         {
-          "start": 38.58,
-          "end": 55.29,
+          "start": 30.93,
+          "end": 38.59,
           "paragraph": 0,
-          "from": 427,
-          "to": 633,
+          "from": 290,
+          "to": 428,
           "match": 0.917
         },
         {
-          "start": 55.29,
-          "end": 69.32,
+          "start": 38.59,
+          "end": 50.97,
           "paragraph": 0,
-          "from": 633,
-          "to": 843,
-          "match": 0.972
+          "from": 428,
+          "to": 563,
+          "match": 0.958
         },
         {
-          "start": 69.32,
-          "end": 84.57,
+          "start": 50.97,
+          "end": 59.47,
           "paragraph": 0,
-          "from": 843,
-          "to": 1031,
-          "match": 0.972
-        },
-        {
-          "start": 84.57,
-          "end": 99.18,
-          "paragraph": 0,
-          "from": 1031,
-          "to": 1247,
-          "match": 0.861
-        },
-        {
-          "start": 99.18,
-          "end": 111.02,
-          "paragraph": 0,
-          "from": 1247,
-          "to": 1457,
+          "from": 563,
+          "to": 699,
           "match": 0.917
         },
         {
-          "start": 111.02,
-          "end": 124.89,
+          "start": 59.47,
+          "end": 69.57,
           "paragraph": 0,
-          "from": 1457,
-          "to": 1692,
+          "from": 699,
+          "to": 845,
+          "match": 1.0
+        },
+        {
+          "start": 69.57,
+          "end": 79.69,
+          "paragraph": 0,
+          "from": 845,
+          "to": 970,
+          "match": 0.958
+        },
+        {
+          "start": 79.69,
+          "end": 89.0,
+          "paragraph": 0,
+          "from": 970,
+          "to": 1109,
+          "match": 0.708
+        },
+        {
+          "start": 89.0,
+          "end": 98.28,
+          "paragraph": 0,
+          "from": 1109,
+          "to": 1250,
+          "match": 1.0
+        },
+        {
+          "start": 98.28,
+          "end": 107.41,
+          "paragraph": 0,
+          "from": 1250,
+          "to": 1393,
           "match": 0.833
         },
         {
-          "start": 124.89,
-          "end": 138.51,
+          "start": 107.41,
+          "end": 116.3,
           "paragraph": 0,
-          "from": 1692,
-          "to": 1920,
-          "match": 0.889
-        },
-        {
-          "start": 138.51,
-          "end": 152.11,
-          "paragraph": 0,
-          "from": 1920,
-          "to": 2134,
-          "match": 0.917
-        },
-        {
-          "start": 152.11,
-          "end": 165.64,
-          "paragraph": 0,
-          "from": 2134,
-          "to": 2326,
-          "match": 0.944
-        },
-        {
-          "start": 165.64,
-          "end": 177.21,
-          "paragraph": 0,
-          "from": 2326,
-          "to": 2499,
-          "match": 1.0
-        },
-        {
-          "start": 177.21,
-          "end": 192.72,
-          "paragraph": 0,
-          "from": 2499,
-          "to": 2707,
-          "match": 1.0
-        },
-        {
-          "start": 192.72,
-          "end": 209.44,
-          "paragraph": 0,
-          "from": 2707,
-          "to": 2914,
-          "match": 0.972
-        },
-        {
-          "start": 209.44,
-          "end": 224.65,
-          "paragraph": 0,
-          "from": 2914,
-          "to": 3130,
-          "match": 0.889
-        },
-        {
-          "start": 224.65,
-          "end": 243.05,
-          "paragraph": 0,
-          "from": 3130,
-          "to": 3336,
-          "match": 0.972
-        },
-        {
-          "start": 243.05,
-          "end": 260.54,
-          "paragraph": 0,
-          "from": 3336,
-          "to": 3540,
-          "match": 0.889
-        },
-        {
-          "start": 260.54,
-          "end": 276.17,
-          "paragraph": 0,
-          "from": 3540,
-          "to": 3759,
-          "match": 0.972
-        },
-        {
-          "start": 276.17,
-          "end": 292.19,
-          "paragraph": 0,
-          "from": 3759,
-          "to": 3976,
-          "match": 0.917
-        },
-        {
-          "start": 292.19,
-          "end": 307.48,
-          "paragraph": 0,
-          "from": 3976,
-          "to": 4175,
-          "match": 0.889
-        },
-        {
-          "start": 307.48,
-          "end": 321.94,
-          "paragraph": 0,
-          "from": 4175,
-          "to": 4391,
-          "match": 0.861
-        },
-        {
-          "start": 321.94,
-          "end": 337.47,
-          "paragraph": 0,
-          "from": 4391,
-          "to": 4620,
+          "from": 1393,
+          "to": 1549,
           "match": 0.833
         },
         {
-          "start": 337.47,
-          "end": 352.26,
+          "start": 116.3,
+          "end": 124.16,
           "paragraph": 0,
-          "from": 4620,
-          "to": 4830,
+          "from": 1549,
+          "to": 1696,
           "match": 0.917
         },
         {
-          "start": 352.26,
-          "end": 366.51,
+          "start": 124.16,
+          "end": 132.9,
           "paragraph": 0,
-          "from": 4830,
-          "to": 5066,
-          "match": 0.972
-        },
-        {
-          "start": 366.51,
-          "end": 386.95,
-          "paragraph": 0,
-          "from": 5066,
-          "to": 5312,
-          "match": 0.972
-        },
-        {
-          "start": 386.95,
-          "end": 402.35,
-          "paragraph": 0,
-          "from": 5312,
-          "to": 5503,
-          "match": 1.0
-        },
-        {
-          "start": 402.35,
-          "end": 416.79,
-          "paragraph": 0,
-          "from": 5503,
-          "to": 5688,
-          "match": 0.972
-        },
-        {
-          "start": 416.79,
-          "end": 430.41,
-          "paragraph": 0,
-          "from": 5688,
-          "to": 5886,
-          "match": 0.972
-        },
-        {
-          "start": 430.41,
-          "end": 448.73,
-          "paragraph": 0,
-          "from": 5886,
-          "to": 6120,
-          "match": 0.972
-        },
-        {
-          "start": 448.73,
-          "end": 464.37,
-          "paragraph": 0,
-          "from": 6120,
-          "to": 6323,
-          "match": 1.0
-        },
-        {
-          "start": 464.37,
-          "end": 477.15,
-          "paragraph": 0,
-          "from": 6323,
-          "to": 6527,
-          "match": 0.972
-        },
-        {
-          "start": 477.15,
-          "end": 494.96,
-          "paragraph": 0,
-          "from": 6527,
-          "to": 6733,
-          "match": 0.972
-        },
-        {
-          "start": 494.96,
-          "end": 505.68,
-          "paragraph": 0,
-          "from": 6733,
-          "to": 6885,
-          "match": 0.963
-        },
-        {
-          "start": 505.68,
-          "end": 521.33,
-          "paragraph": 1,
-          "from": 0,
-          "to": 223,
-          "match": 0.778
-        },
-        {
-          "start": 521.33,
-          "end": 535.6,
-          "paragraph": 1,
-          "from": 223,
-          "to": 444,
-          "match": 1.0
-        },
-        {
-          "start": 535.6,
-          "end": 552.53,
-          "paragraph": 1,
-          "from": 444,
-          "to": 684,
+          "from": 1696,
+          "to": 1841,
           "match": 0.917
         },
         {
-          "start": 552.53,
-          "end": 569.95,
-          "paragraph": 1,
-          "from": 684,
-          "to": 900,
-          "match": 0.806
+          "start": 132.9,
+          "end": 142.99,
+          "paragraph": 0,
+          "from": 1841,
+          "to": 2002,
+          "match": 0.875
         },
         {
-          "start": 569.95,
-          "end": 587.38,
-          "paragraph": 1,
-          "from": 900,
-          "to": 1134,
-          "match": 0.806
-        },
-        {
-          "start": 587.38,
-          "end": 606.44,
-          "paragraph": 1,
-          "from": 1134,
-          "to": 1380,
-          "match": 0.944
-        },
-        {
-          "start": 606.44,
-          "end": 622.61,
-          "paragraph": 1,
-          "from": 1380,
-          "to": 1609,
-          "match": 1.0
-        },
-        {
-          "start": 622.61,
-          "end": 637.48,
-          "paragraph": 1,
-          "from": 1609,
-          "to": 1850,
-          "match": 0.972
-        },
-        {
-          "start": 637.48,
-          "end": 652.87,
-          "paragraph": 1,
-          "from": 1850,
-          "to": 2071,
-          "match": 0.972
-        },
-        {
-          "start": 652.87,
-          "end": 669.32,
-          "paragraph": 1,
-          "from": 2071,
-          "to": 2286,
-          "match": 0.944
-        },
-        {
-          "start": 669.32,
-          "end": 684.68,
-          "paragraph": 1,
-          "from": 2286,
-          "to": 2482,
-          "match": 0.944
-        },
-        {
-          "start": 684.68,
-          "end": 700.29,
-          "paragraph": 1,
-          "from": 2482,
-          "to": 2698,
-          "match": 0.972
-        },
-        {
-          "start": 700.29,
-          "end": 715.47,
-          "paragraph": 1,
-          "from": 2698,
-          "to": 2908,
-          "match": 0.972
-        },
-        {
-          "start": 715.47,
-          "end": 730.38,
-          "paragraph": 1,
-          "from": 2908,
-          "to": 3133,
-          "match": 0.972
-        },
-        {
-          "start": 730.38,
-          "end": 746.0,
-          "paragraph": 1,
-          "from": 3133,
-          "to": 3358,
-          "match": 0.75
-        },
-        {
-          "start": 746.0,
-          "end": 758.67,
-          "paragraph": 1,
-          "from": 3358,
-          "to": 3564,
-          "match": 0.833
-        },
-        {
-          "start": 758.67,
-          "end": 770.83,
-          "paragraph": 1,
-          "from": 3564,
-          "to": 3758,
-          "match": 1.0
-        },
-        {
-          "start": 770.83,
-          "end": 788.46,
-          "paragraph": 1,
-          "from": 3758,
-          "to": 3974,
-          "match": 0.861
-        },
-        {
-          "start": 788.46,
-          "end": 802.25,
-          "paragraph": 1,
-          "from": 3974,
-          "to": 4189,
-          "match": 0.972
-        },
-        {
-          "start": 802.25,
-          "end": 816.87,
-          "paragraph": 1,
-          "from": 4189,
-          "to": 4391,
-          "match": 0.889
-        },
-        {
-          "start": 816.87,
-          "end": 832.41,
-          "paragraph": 1,
-          "from": 4391,
-          "to": 4608,
+          "start": 142.99,
+          "end": 152.13,
+          "paragraph": 0,
+          "from": 2002,
+          "to": 2139,
           "match": 0.917
         },
         {
-          "start": 832.41,
-          "end": 847.12,
-          "paragraph": 1,
-          "from": 4608,
-          "to": 4851,
-          "match": 0.833
-        },
-        {
-          "start": 847.12,
-          "end": 861.79,
-          "paragraph": 1,
-          "from": 4851,
-          "to": 5058,
-          "match": 0.944
-        },
-        {
-          "start": 861.79,
-          "end": 879.76,
-          "paragraph": 1,
-          "from": 5058,
-          "to": 5256,
-          "match": 0.941
-        },
-        {
-          "start": 879.76,
-          "end": 895.88,
-          "paragraph": 2,
-          "from": 0,
-          "to": 239,
-          "match": 0.917
-        },
-        {
-          "start": 895.88,
-          "end": 912.83,
-          "paragraph": 2,
-          "from": 239,
-          "to": 468,
-          "match": 0.972
-        },
-        {
-          "start": 912.83,
-          "end": 928.29,
-          "paragraph": 2,
-          "from": 468,
-          "to": 704,
-          "match": 0.972
-        },
-        {
-          "start": 928.29,
-          "end": 933.85,
-          "paragraph": 2,
-          "from": 704,
-          "to": 778,
+          "start": 152.13,
+          "end": 160.89,
+          "paragraph": 0,
+          "from": 2139,
+          "to": 2274,
           "match": 1.0
         },
         {
-          "start": 933.85,
-          "end": 952.76,
-          "paragraph": 3,
-          "from": 0,
-          "to": 243,
-          "match": 0.944
+          "start": 160.89,
+          "end": 169.29,
+          "paragraph": 0,
+          "from": 2274,
+          "to": 2389,
+          "match": 0.958
         },
         {
-          "start": 952.76,
-          "end": 970.95,
-          "paragraph": 3,
-          "from": 243,
-          "to": 489,
-          "match": 0.889
-        },
-        {
-          "start": 970.95,
-          "end": 985.38,
-          "paragraph": 3,
-          "from": 489,
-          "to": 691,
-          "match": 0.944
-        },
-        {
-          "start": 985.38,
-          "end": 1002.76,
-          "paragraph": 3,
-          "from": 691,
-          "to": 927,
-          "match": 0.972
-        },
-        {
-          "start": 1002.76,
-          "end": 1004.56,
-          "paragraph": 3,
-          "from": 927,
-          "to": 949,
+          "start": 169.29,
+          "end": 177.56,
+          "paragraph": 0,
+          "from": 2389,
+          "to": 2505,
           "match": 1.0
         },
         {
-          "start": 1004.56,
-          "end": 1016.88,
-          "paragraph": 4,
-          "from": 0,
-          "to": 34,
-          "match": 0.833
-        },
-        {
-          "start": 1016.88,
-          "end": 1035.01,
-          "paragraph": 5,
-          "from": 0,
-          "to": 225,
-          "match": 0.889
-        },
-        {
-          "start": 1035.01,
-          "end": 1050.35,
-          "paragraph": 5,
-          "from": 225,
-          "to": 429,
-          "match": 0.917
-        },
-        {
-          "start": 1050.35,
-          "end": 1066.16,
-          "paragraph": 5,
-          "from": 429,
-          "to": 630,
-          "match": 0.944
-        },
-        {
-          "start": 1066.16,
-          "end": 1081.05,
-          "paragraph": 5,
-          "from": 630,
-          "to": 825,
-          "match": 0.972
-        },
-        {
-          "start": 1081.05,
-          "end": 1090.44,
-          "paragraph": 5,
-          "from": 825,
-          "to": 927,
-          "match": 1.0
-        },
-        {
-          "start": 1090.44,
-          "end": 1104.68,
-          "paragraph": 6,
-          "from": 0,
-          "to": 222,
-          "match": 0.944
-        },
-        {
-          "start": 1104.68,
-          "end": 1119.09,
-          "paragraph": 6,
-          "from": 222,
-          "to": 422,
-          "match": 1.0
-        },
-        {
-          "start": 1119.09,
-          "end": 1130.33,
-          "paragraph": 6,
-          "from": 422,
-          "to": 607,
-          "match": 0.944
-        },
-        {
-          "start": 1130.33,
-          "end": 1143.54,
-          "paragraph": 6,
-          "from": 607,
-          "to": 824,
-          "match": 0.944
-        },
-        {
-          "start": 1143.54,
-          "end": 1155.81,
-          "paragraph": 6,
-          "from": 824,
-          "to": 1030,
-          "match": 0.944
-        },
-        {
-          "start": 1155.81,
-          "end": 1171.8,
-          "paragraph": 6,
-          "from": 1030,
-          "to": 1264,
-          "match": 0.917
-        },
-        {
-          "start": 1171.8,
-          "end": 1186.71,
-          "paragraph": 6,
-          "from": 1264,
-          "to": 1496,
-          "match": 1.0
-        },
-        {
-          "start": 1186.71,
-          "end": 1199.16,
-          "paragraph": 6,
-          "from": 1496,
-          "to": 1680,
-          "match": 0.906
-        },
-        {
-          "start": 1199.16,
-          "end": 1211.96,
-          "paragraph": 7,
-          "from": 0,
-          "to": 215,
-          "match": 0.861
-        },
-        {
-          "start": 1211.96,
-          "end": 1227.19,
-          "paragraph": 7,
-          "from": 215,
-          "to": 434,
-          "match": 1.0
-        },
-        {
-          "start": 1227.19,
-          "end": 1244.02,
-          "paragraph": 7,
-          "from": 434,
-          "to": 679,
-          "match": 0.889
-        },
-        {
-          "start": 1244.02,
-          "end": 1254.46,
-          "paragraph": 7,
-          "from": 679,
-          "to": 817,
-          "match": 0.923
-        },
-        {
-          "start": 1254.46,
-          "end": 1270.39,
-          "paragraph": 8,
-          "from": 0,
-          "to": 228,
-          "match": 0.944
-        },
-        {
-          "start": 1270.39,
-          "end": 1285.75,
-          "paragraph": 8,
-          "from": 228,
-          "to": 452,
-          "match": 0.972
-        },
-        {
-          "start": 1285.75,
-          "end": 1298.39,
-          "paragraph": 8,
-          "from": 452,
-          "to": 646,
-          "match": 0.944
-        },
-        {
-          "start": 1298.39,
-          "end": 1315.04,
-          "paragraph": 8,
-          "from": 646,
-          "to": 875,
-          "match": 1.0
-        },
-        {
-          "start": 1315.04,
-          "end": 1326.65,
-          "paragraph": 8,
-          "from": 875,
-          "to": 1098,
-          "match": 1.0
-        },
-        {
-          "start": 1326.65,
-          "end": 1340.36,
-          "paragraph": 8,
-          "from": 1098,
-          "to": 1321,
-          "match": 0.917
-        },
-        {
-          "start": 1340.36,
-          "end": 1354.99,
-          "paragraph": 8,
-          "from": 1321,
-          "to": 1529,
-          "match": 0.972
-        },
-        {
-          "start": 1354.99,
-          "end": 1369.44,
-          "paragraph": 8,
-          "from": 1529,
-          "to": 1760,
-          "match": 0.861
-        },
-        {
-          "start": 1369.44,
-          "end": 1382.23,
-          "paragraph": 8,
-          "from": 1760,
-          "to": 1990,
-          "match": 0.972
-        },
-        {
-          "start": 1382.23,
-          "end": 1396.4,
-          "paragraph": 8,
-          "from": 1990,
-          "to": 2236,
-          "match": 0.861
-        },
-        {
-          "start": 1396.4,
-          "end": 1409.37,
-          "paragraph": 8,
-          "from": 2236,
-          "to": 2434,
-          "match": 0.972
-        },
-        {
-          "start": 1409.37,
-          "end": 1422.82,
-          "paragraph": 8,
-          "from": 2434,
+          "start": 177.56,
+          "end": 186.6,
+          "paragraph": 0,
+          "from": 2505,
           "to": 2643,
-          "match": 0.861
+          "match": 1.0
         },
         {
-          "start": 1422.82,
-          "end": 1437.92,
-          "paragraph": 8,
+          "start": 186.6,
+          "end": 198.61,
+          "paragraph": 0,
           "from": 2643,
-          "to": 2867,
-          "match": 0.972
-        },
-        {
-          "start": 1437.92,
-          "end": 1455.03,
-          "paragraph": 8,
-          "from": 2867,
-          "to": 3095,
-          "match": 0.917
-        },
-        {
-          "start": 1455.03,
-          "end": 1468.63,
-          "paragraph": 8,
-          "from": 3095,
-          "to": 3323,
-          "match": 0.944
-        },
-        {
-          "start": 1468.63,
-          "end": 1483.79,
-          "paragraph": 8,
-          "from": 3323,
-          "to": 3558,
+          "to": 2791,
           "match": 1.0
         },
         {
-          "start": 1483.79,
-          "end": 1497.14,
-          "paragraph": 8,
-          "from": 3558,
-          "to": 3784,
-          "match": 0.861
+          "start": 198.61,
+          "end": 210.03,
+          "paragraph": 0,
+          "from": 2791,
+          "to": 2921,
+          "match": 0.958
         },
         {
-          "start": 1497.14,
-          "end": 1510.42,
-          "paragraph": 8,
-          "from": 3784,
-          "to": 3997,
+          "start": 210.03,
+          "end": 219.31,
+          "paragraph": 0,
+          "from": 2921,
+          "to": 3061,
+          "match": 0.792
+        },
+        {
+          "start": 219.31,
+          "end": 231.81,
+          "paragraph": 0,
+          "from": 3061,
+          "to": 3211,
           "match": 0.917
         },
         {
-          "start": 1510.42,
-          "end": 1522.18,
-          "paragraph": 8,
-          "from": 3997,
-          "to": 4186,
+          "start": 231.81,
+          "end": 242.68,
+          "paragraph": 0,
+          "from": 3211,
+          "to": 3344,
+          "match": 0.958
+        },
+        {
+          "start": 242.68,
+          "end": 254.03,
+          "paragraph": 0,
+          "from": 3344,
+          "to": 3477,
           "match": 0.917
         },
         {
-          "start": 1522.18,
-          "end": 1535.59,
-          "paragraph": 8,
-          "from": 4186,
-          "to": 4420,
-          "match": 0.972
+          "start": 254.03,
+          "end": 264.59,
+          "paragraph": 0,
+          "from": 3477,
+          "to": 3621,
+          "match": 0.875
         },
         {
-          "start": 1535.59,
-          "end": 1548.01,
-          "paragraph": 8,
-          "from": 4420,
-          "to": 4617,
-          "match": 0.972
+          "start": 264.59,
+          "end": 275.56,
+          "paragraph": 0,
+          "from": 3621,
+          "to": 3767,
+          "match": 1.0
         },
         {
-          "start": 1548.01,
-          "end": 1564.69,
-          "paragraph": 8,
-          "from": 4617,
-          "to": 4853,
-          "match": 0.917
+          "start": 275.56,
+          "end": 285.57,
+          "paragraph": 0,
+          "from": 3767,
+          "to": 3900,
+          "match": 0.958
         },
         {
-          "start": 1564.69,
-          "end": 1578.53,
-          "paragraph": 8,
-          "from": 4853,
-          "to": 5083,
-          "match": 0.944
+          "start": 285.57,
+          "end": 296.83,
+          "paragraph": 0,
+          "from": 3900,
+          "to": 4052,
+          "match": 0.875
         },
         {
-          "start": 1578.53,
-          "end": 1596.38,
-          "paragraph": 8,
-          "from": 5083,
-          "to": 5299,
-          "match": 0.972
-        },
-        {
-          "start": 1596.38,
-          "end": 1613.56,
-          "paragraph": 8,
-          "from": 5299,
-          "to": 5515,
-          "match": 0.972
-        },
-        {
-          "start": 1613.56,
-          "end": 1628.86,
-          "paragraph": 8,
-          "from": 5515,
-          "to": 5717,
-          "match": 0.972
-        },
-        {
-          "start": 1628.86,
-          "end": 1644.11,
-          "paragraph": 8,
-          "from": 5717,
-          "to": 5922,
-          "match": 0.972
-        },
-        {
-          "start": 1644.11,
-          "end": 1660.85,
-          "paragraph": 8,
-          "from": 5922,
-          "to": 6147,
-          "match": 0.861
-        },
-        {
-          "start": 1660.85,
-          "end": 1675.47,
-          "paragraph": 8,
-          "from": 6147,
-          "to": 6348,
-          "match": 0.944
-        },
-        {
-          "start": 1675.47,
-          "end": 1687.8,
-          "paragraph": 8,
-          "from": 6348,
-          "to": 6549,
+          "start": 296.83,
+          "end": 307.5,
+          "paragraph": 0,
+          "from": 4052,
+          "to": 4183,
           "match": 0.833
         },
         {
-          "start": 1687.8,
-          "end": 1702.03,
-          "paragraph": 8,
-          "from": 6549,
-          "to": 6748,
-          "match": 0.944
-        },
-        {
-          "start": 1702.03,
-          "end": 1717.78,
-          "paragraph": 8,
-          "from": 6748,
-          "to": 6968,
+          "start": 307.5,
+          "end": 317.64,
+          "paragraph": 0,
+          "from": 4183,
+          "to": 4319,
           "match": 1.0
         },
         {
-          "start": 1717.78,
-          "end": 1731.95,
-          "paragraph": 8,
-          "from": 6968,
-          "to": 7106,
-          "match": 0.92
-        },
-        {
-          "start": 1731.95,
-          "end": 1745.54,
-          "paragraph": 9,
-          "from": 0,
-          "to": 212,
-          "match": 0.944
-        },
-        {
-          "start": 1745.54,
-          "end": 1760.3,
-          "paragraph": 9,
-          "from": 212,
-          "to": 432,
-          "match": 0.917
-        },
-        {
-          "start": 1760.3,
-          "end": 1774.23,
-          "paragraph": 9,
-          "from": 432,
-          "to": 639,
-          "match": 0.917
-        },
-        {
-          "start": 1774.23,
-          "end": 1789.31,
-          "paragraph": 9,
-          "from": 639,
-          "to": 853,
-          "match": 1.0
-        },
-        {
-          "start": 1789.31,
-          "end": 1795.06,
-          "paragraph": 9,
-          "from": 853,
-          "to": 913,
-          "match": 0.9
-        },
-        {
-          "start": 1795.06,
-          "end": 1808.28,
-          "paragraph": 10,
-          "from": 0,
-          "to": 214,
-          "match": 0.889
-        },
-        {
-          "start": 1808.28,
-          "end": 1823.55,
-          "paragraph": 10,
-          "from": 214,
-          "to": 440,
-          "match": 0.972
-        },
-        {
-          "start": 1823.55,
-          "end": 1838.21,
-          "paragraph": 10,
-          "from": 440,
-          "to": 664,
-          "match": 0.917
-        },
-        {
-          "start": 1838.21,
-          "end": 1854.08,
-          "paragraph": 10,
-          "from": 664,
-          "to": 870,
-          "match": 0.944
-        },
-        {
-          "start": 1854.08,
-          "end": 1871.14,
-          "paragraph": 10,
-          "from": 870,
-          "to": 1082,
-          "match": 0.972
-        },
-        {
-          "start": 1871.14,
-          "end": 1885.74,
-          "paragraph": 10,
-          "from": 1082,
-          "to": 1304,
-          "match": 0.889
-        },
-        {
-          "start": 1885.74,
-          "end": 1903.19,
-          "paragraph": 10,
-          "from": 1304,
-          "to": 1519,
-          "match": 0.833
-        },
-        {
-          "start": 1903.19,
-          "end": 1919.99,
-          "paragraph": 10,
-          "from": 1519,
-          "to": 1737,
-          "match": 1.0
-        },
-        {
-          "start": 1919.99,
-          "end": 1933.5,
-          "paragraph": 10,
-          "from": 1737,
-          "to": 1955,
-          "match": 0.972
-        },
-        {
-          "start": 1933.5,
-          "end": 1950.3,
-          "paragraph": 10,
-          "from": 1955,
-          "to": 2171,
-          "match": 0.972
-        },
-        {
-          "start": 1950.3,
-          "end": 1955.93,
-          "paragraph": 10,
-          "from": 2171,
-          "to": 2226,
-          "match": 0.9
-        },
-        {
-          "start": 1955.93,
-          "end": 1967.65,
-          "paragraph": 11,
-          "from": 0,
-          "to": 207,
-          "match": 1.0
-        },
-        {
-          "start": 1967.65,
-          "end": 1984.05,
-          "paragraph": 11,
-          "from": 207,
-          "to": 434,
-          "match": 0.972
-        },
-        {
-          "start": 1984.05,
-          "end": 1998.14,
-          "paragraph": 11,
-          "from": 434,
-          "to": 648,
-          "match": 0.917
-        },
-        {
-          "start": 1998.14,
-          "end": 2005.18,
-          "paragraph": 11,
-          "from": 648,
-          "to": 739,
-          "match": 0.933
-        },
-        {
-          "start": 2005.18,
-          "end": 2019.14,
-          "paragraph": 12,
-          "from": 0,
-          "to": 233,
-          "match": 0.917
-        },
-        {
-          "start": 2019.14,
-          "end": 2034.37,
-          "paragraph": 12,
-          "from": 233,
-          "to": 468,
-          "match": 0.917
-        },
-        {
-          "start": 2034.37,
-          "end": 2048.26,
-          "paragraph": 12,
-          "from": 468,
-          "to": 674,
-          "match": 0.778
-        },
-        {
-          "start": 2048.26,
-          "end": 2064.62,
-          "paragraph": 12,
-          "from": 674,
-          "to": 882,
-          "match": 0.917
-        },
-        {
-          "start": 2064.62,
-          "end": 2078.23,
-          "paragraph": 12,
-          "from": 882,
-          "to": 1087,
-          "match": 0.917
-        },
-        {
-          "start": 2078.23,
-          "end": 2091.92,
-          "paragraph": 12,
-          "from": 1087,
-          "to": 1302,
-          "match": 0.861
-        },
-        {
-          "start": 2091.92,
-          "end": 2106.14,
-          "paragraph": 12,
-          "from": 1302,
-          "to": 1512,
-          "match": 0.972
-        },
-        {
-          "start": 2106.14,
-          "end": 2107.58,
-          "paragraph": 12,
-          "from": 1512,
-          "to": 1530,
-          "match": 1.0
-        },
-        {
-          "start": 2107.58,
-          "end": 2121.38,
-          "paragraph": 13,
-          "from": 0,
-          "to": 212,
-          "match": 0.944
-        },
-        {
-          "start": 2121.38,
-          "end": 2139.46,
-          "paragraph": 13,
-          "from": 212,
-          "to": 441,
-          "match": 1.0
-        },
-        {
-          "start": 2139.46,
-          "end": 2155.78,
-          "paragraph": 13,
-          "from": 441,
-          "to": 671,
-          "match": 1.0
-        },
-        {
-          "start": 2155.78,
-          "end": 2170.25,
-          "paragraph": 13,
-          "from": 671,
-          "to": 890,
-          "match": 0.889
-        },
-        {
-          "start": 2170.25,
-          "end": 2184.23,
-          "paragraph": 13,
-          "from": 890,
-          "to": 1103,
-          "match": 0.917
-        },
-        {
-          "start": 2184.23,
-          "end": 2196.89,
-          "paragraph": 13,
-          "from": 1103,
-          "to": 1288,
-          "match": 0.889
-        },
-        {
-          "start": 2196.89,
-          "end": 2198.22,
-          "paragraph": 13,
-          "from": 1288,
-          "to": 1303,
-          "match": 1.0
-        },
-        {
-          "start": 2198.22,
-          "end": 2203.4,
-          "paragraph": 14,
-          "from": 0,
-          "to": 38,
-          "match": 0.714
-        },
-        {
-          "start": 2203.4,
-          "end": 2219.63,
-          "paragraph": 15,
-          "from": 0,
-          "to": 203,
-          "match": 1.0
-        },
-        {
-          "start": 2219.63,
-          "end": 2226.54,
-          "paragraph": 15,
-          "from": 203,
-          "to": 337,
-          "match": 0.905
-        },
-        {
-          "start": 2226.54,
-          "end": 2239.86,
-          "paragraph": 16,
-          "from": 0,
-          "to": 198,
-          "match": 0.889
-        },
-        {
-          "start": 2239.86,
-          "end": 2247.73,
-          "paragraph": 16,
-          "from": 198,
-          "to": 296,
-          "match": 1.0
-        },
-        {
-          "start": 2247.73,
-          "end": 2260.44,
-          "paragraph": 17,
-          "from": 0,
-          "to": 192,
-          "match": 0.917
-        },
-        {
-          "start": 2260.44,
-          "end": 2270.84,
-          "paragraph": 17,
-          "from": 192,
-          "to": 376,
-          "match": 0.917
-        },
-        {
-          "start": 2270.84,
-          "end": 2281.89,
-          "paragraph": 17,
-          "from": 376,
-          "to": 560,
-          "match": 0.75
-        },
-        {
-          "start": 2281.89,
-          "end": 2296.79,
-          "paragraph": 17,
-          "from": 560,
-          "to": 742,
-          "match": 0.917
-        },
-        {
-          "start": 2296.79,
-          "end": 2309.72,
-          "paragraph": 17,
-          "from": 742,
-          "to": 927,
-          "match": 0.833
-        },
-        {
-          "start": 2309.72,
-          "end": 2324.26,
-          "paragraph": 17,
-          "from": 927,
-          "to": 1123,
-          "match": 0.944
-        },
-        {
-          "start": 2324.26,
-          "end": 2333.78,
-          "paragraph": 17,
-          "from": 1123,
-          "to": 1249,
-          "match": 0.955
-        },
-        {
-          "start": 2333.78,
-          "end": 2347.95,
-          "paragraph": 18,
-          "from": 0,
-          "to": 213,
-          "match": 0.917
-        },
-        {
-          "start": 2347.95,
-          "end": 2365.71,
-          "paragraph": 18,
-          "from": 213,
-          "to": 411,
-          "match": 0.917
-        },
-        {
-          "start": 2365.71,
-          "end": 2382.96,
-          "paragraph": 18,
-          "from": 411,
-          "to": 606,
-          "match": 0.917
-        },
-        {
-          "start": 2382.96,
-          "end": 2394.86,
-          "paragraph": 18,
-          "from": 606,
-          "to": 801,
-          "match": 0.972
-        },
-        {
-          "start": 2394.86,
-          "end": 2407.26,
-          "paragraph": 18,
-          "from": 801,
-          "to": 995,
-          "match": 0.972
-        },
-        {
-          "start": 2407.26,
-          "end": 2423.09,
-          "paragraph": 18,
-          "from": 995,
-          "to": 1200,
-          "match": 1.0
-        },
-        {
-          "start": 2423.09,
-          "end": 2424.9,
-          "paragraph": 18,
-          "from": 1200,
-          "to": 1216,
-          "match": 1.0
-        },
-        {
-          "start": 2424.9,
-          "end": 2439.14,
-          "paragraph": 19,
-          "from": 0,
-          "to": 206,
-          "match": 0.972
-        },
-        {
-          "start": 2439.14,
-          "end": 2454.34,
-          "paragraph": 19,
-          "from": 206,
-          "to": 420,
-          "match": 0.944
-        },
-        {
-          "start": 2454.34,
-          "end": 2466.17,
-          "paragraph": 19,
-          "from": 420,
-          "to": 609,
-          "match": 0.778
-        },
-        {
-          "start": 2466.17,
-          "end": 2483.35,
-          "paragraph": 19,
-          "from": 609,
-          "to": 809,
-          "match": 0.972
-        },
-        {
-          "start": 2483.35,
-          "end": 2501.35,
-          "paragraph": 19,
-          "from": 809,
-          "to": 1024,
-          "match": 0.944
-        },
-        {
-          "start": 2501.35,
-          "end": 2514.95,
-          "paragraph": 19,
-          "from": 1024,
-          "to": 1239,
-          "match": 0.917
-        },
-        {
-          "start": 2514.95,
-          "end": 2530.15,
-          "paragraph": 19,
-          "from": 1239,
-          "to": 1449,
-          "match": 0.944
-        },
-        {
-          "start": 2530.15,
-          "end": 2546.26,
-          "paragraph": 19,
-          "from": 1449,
-          "to": 1649,
-          "match": 0.944
-        },
-        {
-          "start": 2546.26,
-          "end": 2562.31,
-          "paragraph": 19,
-          "from": 1649,
-          "to": 1846,
-          "match": 0.944
-        },
-        {
-          "start": 2562.31,
-          "end": 2567.62,
-          "paragraph": 19,
-          "from": 1846,
-          "to": 1901,
-          "match": 1.0
-        },
-        {
-          "start": 2567.62,
-          "end": 2583.73,
-          "paragraph": 20,
-          "from": 0,
-          "to": 230,
-          "match": 0.972
-        },
-        {
-          "start": 2583.73,
-          "end": 2588.18,
-          "paragraph": 20,
-          "from": 230,
-          "to": 283,
-          "match": 0.7
-        },
-        {
-          "start": 2588.18,
-          "end": 2603.9,
-          "paragraph": 21,
-          "from": 0,
-          "to": 218,
-          "match": 0.972
-        },
-        {
-          "start": 2603.9,
-          "end": 2617.39,
-          "paragraph": 21,
-          "from": 218,
-          "to": 437,
-          "match": 0.972
-        },
-        {
-          "start": 2617.39,
-          "end": 2635.67,
-          "paragraph": 21,
-          "from": 437,
-          "to": 644,
-          "match": 0.833
-        },
-        {
-          "start": 2635.67,
-          "end": 2650.85,
-          "paragraph": 21,
-          "from": 644,
-          "to": 838,
-          "match": 0.917
-        },
-        {
-          "start": 2650.85,
-          "end": 2658.74,
-          "paragraph": 21,
-          "from": 838,
-          "to": 947,
-          "match": 0.9
-        },
-        {
-          "start": 2658.74,
-          "end": 2674.98,
-          "paragraph": 22,
-          "from": 0,
-          "to": 214,
-          "match": 0.944
-        },
-        {
-          "start": 2674.98,
-          "end": 2691.65,
-          "paragraph": 22,
-          "from": 214,
-          "to": 415,
-          "match": 0.833
-        },
-        {
-          "start": 2691.65,
-          "end": 2712.42,
-          "paragraph": 22,
-          "from": 415,
-          "to": 652,
-          "match": 0.861
-        },
-        {
-          "start": 2712.42,
-          "end": 2724.22,
-          "paragraph": 22,
-          "from": 652,
-          "to": 858,
-          "match": 0.972
-        },
-        {
-          "start": 2724.22,
-          "end": 2735.51,
-          "paragraph": 22,
-          "from": 858,
-          "to": 1024,
-          "match": 0.929
-        },
-        {
-          "start": 2735.51,
-          "end": 2748.55,
-          "paragraph": 23,
-          "from": 0,
-          "to": 205,
-          "match": 0.889
-        },
-        {
-          "start": 2748.55,
-          "end": 2762.05,
-          "paragraph": 23,
-          "from": 205,
-          "to": 405,
-          "match": 0.972
-        },
-        {
-          "start": 2762.05,
-          "end": 2775.87,
-          "paragraph": 23,
-          "from": 405,
-          "to": 587,
-          "match": 0.931
-        },
-        {
-          "start": 2775.87,
-          "end": 2793.32,
-          "paragraph": 24,
-          "from": 0,
-          "to": 231,
-          "match": 0.889
-        },
-        {
-          "start": 2793.32,
-          "end": 2809.73,
-          "paragraph": 24,
-          "from": 231,
-          "to": 477,
-          "match": 0.861
-        },
-        {
-          "start": 2809.73,
-          "end": 2824.96,
-          "paragraph": 24,
-          "from": 477,
-          "to": 708,
-          "match": 0.889
-        },
-        {
-          "start": 2824.96,
-          "end": 2828.57,
-          "paragraph": 24,
-          "from": 708,
-          "to": 779,
-          "match": 0.889
-        },
-        {
-          "start": 2828.57,
-          "end": 2847.46,
-          "paragraph": 25,
-          "from": 0,
-          "to": 215,
-          "match": 0.972
-        },
-        {
-          "start": 2847.46,
-          "end": 2861.87,
-          "paragraph": 25,
-          "from": 215,
-          "to": 418,
-          "match": 0.889
-        },
-        {
-          "start": 2861.87,
-          "end": 2877.56,
-          "paragraph": 25,
-          "from": 418,
-          "to": 638,
-          "match": 0.889
-        },
-        {
-          "start": 2877.56,
-          "end": 2891.78,
-          "paragraph": 25,
-          "from": 638,
-          "to": 818,
-          "match": 0.929
-        },
-        {
-          "start": 2891.78,
-          "end": 2904.0,
-          "paragraph": 26,
-          "from": 0,
-          "to": 134,
-          "match": 0.727
-        },
-        {
-          "start": 2904.0,
-          "end": 2918.84,
-          "paragraph": 27,
-          "from": 0,
-          "to": 208,
-          "match": 0.944
-        },
-        {
-          "start": 2918.84,
-          "end": 2933.42,
-          "paragraph": 27,
-          "from": 208,
-          "to": 412,
-          "match": 0.917
-        },
-        {
-          "start": 2933.42,
-          "end": 2946.67,
-          "paragraph": 27,
-          "from": 412,
-          "to": 634,
-          "match": 0.917
-        },
-        {
-          "start": 2946.67,
-          "end": 2961.83,
-          "paragraph": 27,
-          "from": 634,
-          "to": 853,
-          "match": 0.889
-        },
-        {
-          "start": 2961.83,
-          "end": 2979.22,
-          "paragraph": 27,
-          "from": 853,
-          "to": 1066,
-          "match": 0.917
-        },
-        {
-          "start": 2979.22,
-          "end": 2992.7,
-          "paragraph": 27,
-          "from": 1066,
-          "to": 1271,
-          "match": 0.972
-        },
-        {
-          "start": 2992.7,
-          "end": 3005.79,
-          "paragraph": 27,
-          "from": 1271,
-          "to": 1485,
-          "match": 0.944
-        },
-        {
-          "start": 3005.79,
-          "end": 3020.89,
-          "paragraph": 27,
-          "from": 1485,
-          "to": 1713,
-          "match": 0.972
-        },
-        {
-          "start": 3020.89,
-          "end": 3035.25,
-          "paragraph": 27,
-          "from": 1713,
-          "to": 1946,
-          "match": 0.972
-        },
-        {
-          "start": 3035.25,
-          "end": 3049.86,
-          "paragraph": 27,
-          "from": 1946,
-          "to": 2174,
-          "match": 0.889
-        },
-        {
-          "start": 3049.86,
-          "end": 3061.43,
-          "paragraph": 27,
-          "from": 2174,
-          "to": 2364,
-          "match": 0.833
-        },
-        {
-          "start": 3061.43,
-          "end": 3074.05,
-          "paragraph": 27,
-          "from": 2364,
-          "to": 2569,
-          "match": 0.861
-        },
-        {
-          "start": 3074.05,
-          "end": 3088.23,
-          "paragraph": 27,
-          "from": 2569,
-          "to": 2789,
-          "match": 0.889
-        },
-        {
-          "start": 3088.23,
-          "end": 3104.04,
-          "paragraph": 27,
-          "from": 2789,
-          "to": 3033,
-          "match": 1.0
-        },
-        {
-          "start": 3104.04,
-          "end": 3116.04,
-          "paragraph": 27,
-          "from": 3033,
-          "to": 3226,
-          "match": 0.944
-        },
-        {
-          "start": 3116.04,
-          "end": 3132.27,
-          "paragraph": 27,
-          "from": 3226,
-          "to": 3492,
-          "match": 0.972
-        },
-        {
-          "start": 3132.27,
-          "end": 3151.31,
-          "paragraph": 27,
-          "from": 3492,
-          "to": 3728,
-          "match": 0.917
-        },
-        {
-          "start": 3151.31,
-          "end": 3155.44,
-          "paragraph": 27,
-          "from": 3728,
-          "to": 3795,
-          "match": 0.667
-        },
-        {
-          "start": 3155.44,
-          "end": 3170.06,
-          "paragraph": 28,
-          "from": 0,
-          "to": 211,
-          "match": 0.972
-        },
-        {
-          "start": 3170.06,
-          "end": 3189.0,
-          "paragraph": 28,
-          "from": 211,
-          "to": 435,
-          "match": 0.972
-        },
-        {
-          "start": 3189.0,
-          "end": 3200.89,
-          "paragraph": 28,
-          "from": 435,
-          "to": 630,
-          "match": 1.0
-        },
-        {
-          "start": 3200.89,
-          "end": 3216.16,
-          "paragraph": 28,
-          "from": 630,
-          "to": 869,
-          "match": 1.0
-        },
-        {
-          "start": 3216.16,
-          "end": 3230.77,
-          "paragraph": 28,
-          "from": 869,
-          "to": 1092,
-          "match": 0.944
-        },
-        {
-          "start": 3230.77,
-          "end": 3244.99,
-          "paragraph": 28,
-          "from": 1092,
-          "to": 1302,
-          "match": 0.944
-        },
-        {
-          "start": 3244.99,
-          "end": 3256.99,
-          "paragraph": 28,
-          "from": 1302,
-          "to": 1490,
-          "match": 1.0
-        },
-        {
-          "start": 3256.99,
-          "end": 3276.28,
-          "paragraph": 28,
-          "from": 1490,
-          "to": 1748,
-          "match": 0.917
-        },
-        {
-          "start": 3276.28,
-          "end": 3296.15,
-          "paragraph": 28,
-          "from": 1748,
-          "to": 1990,
-          "match": 0.944
-        },
-        {
-          "start": 3296.15,
-          "end": 3313.36,
-          "paragraph": 28,
-          "from": 1990,
-          "to": 2221,
-          "match": 0.889
-        },
-        {
-          "start": 3313.36,
-          "end": 3328.52,
-          "paragraph": 28,
-          "from": 2221,
-          "to": 2447,
-          "match": 0.944
-        },
-        {
-          "start": 3328.52,
-          "end": 3341.9,
-          "paragraph": 28,
-          "from": 2447,
-          "to": 2683,
-          "match": 0.917
-        },
-        {
-          "start": 3341.9,
-          "end": 3354.63,
-          "paragraph": 28,
-          "from": 2683,
-          "to": 2897,
-          "match": 0.944
-        },
-        {
-          "start": 3354.63,
-          "end": 3367.75,
-          "paragraph": 28,
-          "from": 2897,
-          "to": 3102,
-          "match": 0.833
-        },
-        {
-          "start": 3367.75,
-          "end": 3368.99,
-          "paragraph": 28,
-          "from": 3102,
-          "to": 3124,
-          "match": 1.0
-        },
-        {
-          "start": 3368.99,
-          "end": 3384.46,
-          "paragraph": 29,
-          "from": 0,
-          "to": 209,
-          "match": 0.944
-        },
-        {
-          "start": 3384.46,
-          "end": 3403.34,
-          "paragraph": 29,
-          "from": 209,
-          "to": 449,
-          "match": 0.917
-        },
-        {
-          "start": 3403.34,
-          "end": 3420.42,
-          "paragraph": 29,
-          "from": 449,
-          "to": 669,
-          "match": 0.889
-        },
-        {
-          "start": 3420.42,
-          "end": 3435.12,
-          "paragraph": 29,
-          "from": 669,
-          "to": 870,
-          "match": 0.889
-        },
-        {
-          "start": 3435.12,
-          "end": 3450.3,
-          "paragraph": 29,
-          "from": 870,
-          "to": 1102,
-          "match": 0.972
-        },
-        {
-          "start": 3450.3,
-          "end": 3465.78,
-          "paragraph": 29,
-          "from": 1102,
-          "to": 1317,
-          "match": 0.833
-        },
-        {
-          "start": 3465.78,
-          "end": 3480.32,
-          "paragraph": 29,
-          "from": 1317,
-          "to": 1526,
-          "match": 0.917
-        },
-        {
-          "start": 3480.32,
-          "end": 3496.01,
-          "paragraph": 29,
-          "from": 1526,
-          "to": 1747,
-          "match": 0.889
-        },
-        {
-          "start": 3496.01,
-          "end": 3510.39,
-          "paragraph": 29,
-          "from": 1747,
-          "to": 1951,
-          "match": 0.889
-        },
-        {
-          "start": 3510.39,
-          "end": 3524.6,
-          "paragraph": 29,
-          "from": 1951,
-          "to": 2195,
-          "match": 0.861
-        },
-        {
-          "start": 3524.6,
-          "end": 3537.15,
-          "paragraph": 29,
-          "from": 2195,
-          "to": 2396,
-          "match": 1.0
-        },
-        {
-          "start": 3537.15,
-          "end": 3540.84,
-          "paragraph": 29,
-          "from": 2396,
-          "to": 2451,
+          "start": 317.64,
+          "end": 323.28,
+          "paragraph": 0,
+          "from": 4319,
+          "to": 4410,
           "match": 0.857
         },
         {
-          "start": 3540.84,
-          "end": 3556.6,
-          "paragraph": 30,
-          "from": 0,
-          "to": 196,
-          "match": 0.972
-        },
-        {
-          "start": 3556.6,
-          "end": 3571.36,
-          "paragraph": 30,
-          "from": 196,
-          "to": 395,
-          "match": 0.944
-        },
-        {
-          "start": 3571.36,
-          "end": 3586.33,
-          "paragraph": 30,
-          "from": 395,
-          "to": 616,
-          "match": 0.917
-        },
-        {
-          "start": 3586.33,
-          "end": 3598.77,
-          "paragraph": 30,
-          "from": 616,
-          "to": 820,
-          "match": 0.889
-        },
-        {
-          "start": 3598.77,
-          "end": 3612.76,
-          "paragraph": 30,
-          "from": 820,
-          "to": 1034,
-          "match": 1.0
-        },
-        {
-          "start": 3612.76,
-          "end": 3628.09,
-          "paragraph": 30,
-          "from": 1034,
-          "to": 1252,
-          "match": 0.944
-        },
-        {
-          "start": 3628.09,
-          "end": 3640.53,
-          "paragraph": 30,
-          "from": 1252,
-          "to": 1473,
-          "match": 0.972
-        },
-        {
-          "start": 3640.53,
-          "end": 3645.5,
-          "paragraph": 30,
-          "from": 1473,
-          "to": 1535,
-          "match": 0.7
-        },
-        {
-          "start": 3645.5,
-          "end": 3659.26,
-          "paragraph": 31,
-          "from": 0,
-          "to": 199,
-          "match": 0.889
-        },
-        {
-          "start": 3659.26,
-          "end": 3674.72,
-          "paragraph": 31,
-          "from": 199,
-          "to": 432,
-          "match": 0.861
-        },
-        {
-          "start": 3674.72,
-          "end": 3687.99,
-          "paragraph": 31,
-          "from": 432,
-          "to": 649,
+          "start": 323.28,
+          "end": 333.16,
+          "paragraph": 0,
+          "from": 4430,
+          "to": 4574,
           "match": 0.833
         },
         {
-          "start": 3687.99,
-          "end": 3707.25,
-          "paragraph": 31,
-          "from": 649,
-          "to": 885,
-          "match": 0.861
+          "start": 333.16,
+          "end": 343.84,
+          "paragraph": 0,
+          "from": 4574,
+          "to": 4729,
+          "match": 0.958
         },
         {
-          "start": 3707.25,
-          "end": 3722.69,
-          "paragraph": 31,
-          "from": 885,
-          "to": 1090,
-          "match": 0.944
+          "start": 343.84,
+          "end": 353.41,
+          "paragraph": 0,
+          "from": 4729,
+          "to": 4879,
+          "match": 1.0
         },
         {
-          "start": 3722.69,
-          "end": 3739.07,
-          "paragraph": 31,
-          "from": 1090,
-          "to": 1303,
+          "start": 353.41,
+          "end": 363.1,
+          "paragraph": 0,
+          "from": 4879,
+          "to": 5043,
+          "match": 0.958
+        },
+        {
+          "start": 363.1,
+          "end": 374.74,
+          "paragraph": 0,
+          "from": 5043,
+          "to": 5186,
+          "match": 0.958
+        },
+        {
+          "start": 374.74,
+          "end": 386.9,
+          "paragraph": 0,
+          "from": 5186,
+          "to": 5350,
+          "match": 0.958
+        },
+        {
+          "start": 386.9,
+          "end": 398.47,
+          "paragraph": 0,
+          "from": 5350,
+          "to": 5483,
+          "match": 1.0
+        },
+        {
+          "start": 398.47,
+          "end": 407.81,
+          "paragraph": 0,
+          "from": 5483,
+          "to": 5606,
+          "match": 0.958
+        },
+        {
+          "start": 407.81,
+          "end": 418.05,
+          "paragraph": 0,
+          "from": 5606,
+          "to": 5734,
+          "match": 0.958
+        },
+        {
+          "start": 418.05,
+          "end": 426.8,
+          "paragraph": 0,
+          "from": 5734,
+          "to": 5866,
+          "match": 0.958
+        },
+        {
+          "start": 426.8,
+          "end": 437.29,
+          "paragraph": 0,
+          "from": 5866,
+          "to": 6009,
+          "match": 0.958
+        },
+        {
+          "start": 437.29,
+          "end": 449.76,
+          "paragraph": 0,
+          "from": 6009,
+          "to": 6159,
+          "match": 0.958
+        },
+        {
+          "start": 449.76,
+          "end": 459.97,
+          "paragraph": 0,
+          "from": 6159,
+          "to": 6294,
           "match": 0.917
         },
         {
-          "start": 3739.07,
-          "end": 3753.0,
-          "paragraph": 31,
-          "from": 1303,
-          "to": 1412,
+          "start": 459.97,
+          "end": 469.8,
+          "paragraph": 0,
+          "from": 6294,
+          "to": 6425,
           "match": 1.0
+        },
+        {
+          "start": 469.8,
+          "end": 478.53,
+          "paragraph": 0,
+          "from": 6425,
+          "to": 6570,
+          "match": 0.875
+        },
+        {
+          "start": 478.53,
+          "end": 490.27,
+          "paragraph": 0,
+          "from": 6570,
+          "to": 6705,
+          "match": 1.0
+        },
+        {
+          "start": 490.27,
+          "end": 500.44,
+          "paragraph": 0,
+          "from": 6705,
+          "to": 6837,
+          "match": 0.958
+        },
+        {
+          "start": 500.44,
+          "end": 505.8,
+          "paragraph": 0,
+          "from": 6837,
+          "to": 6915,
+          "match": 1.0
+        },
+        {
+          "start": 505.8,
+          "end": 516.07,
+          "paragraph": 1,
+          "from": 0,
+          "to": 138,
+          "match": 0.917
+        },
+        {
+          "start": 516.07,
+          "end": 527.14,
+          "paragraph": 1,
+          "from": 138,
+          "to": 305,
+          "match": 0.792
+        },
+        {
+          "start": 527.14,
+          "end": 535.86,
+          "paragraph": 1,
+          "from": 305,
+          "to": 446,
+          "match": 1.0
+        },
+        {
+          "start": 535.86,
+          "end": 548.02,
+          "paragraph": 1,
+          "from": 446,
+          "to": 615,
+          "match": 0.917
+        },
+        {
+          "start": 548.02,
+          "end": 557.03,
+          "paragraph": 1,
+          "from": 615,
+          "to": 755,
+          "match": 0.917
+        },
+        {
+          "start": 557.03,
+          "end": 570.84,
+          "paragraph": 1,
+          "from": 755,
+          "to": 904,
+          "match": 0.792
+        },
+        {
+          "start": 570.84,
+          "end": 582.05,
+          "paragraph": 1,
+          "from": 904,
+          "to": 1064,
+          "match": 0.958
+        },
+        {
+          "start": 582.05,
+          "end": 593.24,
+          "paragraph": 1,
+          "from": 1064,
+          "to": 1204,
+          "match": 0.833
+        },
+        {
+          "start": 593.24,
+          "end": 607.45,
+          "paragraph": 1,
+          "from": 1204,
+          "to": 1386,
+          "match": 0.875
+        },
+        {
+          "start": 607.45,
+          "end": 617.2,
+          "paragraph": 1,
+          "from": 1386,
+          "to": 1552,
+          "match": 1.0
+        },
+        {
+          "start": 617.2,
+          "end": 626.41,
+          "paragraph": 1,
+          "from": 1552,
+          "to": 1683,
+          "match": 1.0
+        },
+        {
+          "start": 626.41,
+          "end": 638.13,
+          "paragraph": 1,
+          "from": 1683,
+          "to": 1858,
+          "match": 0.958
+        },
+        {
+          "start": 638.13,
+          "end": 648.42,
+          "paragraph": 1,
+          "from": 1858,
+          "to": 2016,
+          "match": 1.0
+        },
+        {
+          "start": 648.42,
+          "end": 659.28,
+          "paragraph": 1,
+          "from": 2016,
+          "to": 2161,
+          "match": 1.0
+        },
+        {
+          "start": 659.28,
+          "end": 668.65,
+          "paragraph": 1,
+          "from": 2161,
+          "to": 2296,
+          "match": 0.958
+        },
+        {
+          "start": 668.65,
+          "end": 680.37,
+          "paragraph": 1,
+          "from": 2296,
+          "to": 2428,
+          "match": 0.958
+        },
+        {
+          "start": 680.37,
+          "end": 690.29,
+          "paragraph": 1,
+          "from": 2428,
+          "to": 2567,
+          "match": 1.0
+        },
+        {
+          "start": 690.29,
+          "end": 700.03,
+          "paragraph": 1,
+          "from": 2567,
+          "to": 2708,
+          "match": 0.917
+        },
+        {
+          "start": 700.03,
+          "end": 710.91,
+          "paragraph": 1,
+          "from": 2708,
+          "to": 2848,
+          "match": 0.958
+        },
+        {
+          "start": 710.91,
+          "end": 720.2,
+          "paragraph": 1,
+          "from": 2848,
+          "to": 2995,
+          "match": 1.0
+        },
+        {
+          "start": 720.2,
+          "end": 730.25,
+          "paragraph": 1,
+          "from": 2995,
+          "to": 3143,
+          "match": 0.958
+        },
+        {
+          "start": 730.25,
+          "end": 742.63,
+          "paragraph": 1,
+          "from": 3143,
+          "to": 3303,
+          "match": 0.708
+        },
+        {
+          "start": 742.63,
+          "end": 751.4,
+          "paragraph": 1,
+          "from": 3303,
+          "to": 3445,
+          "match": 0.708
+        },
+        {
+          "start": 751.4,
+          "end": 758.91,
+          "paragraph": 1,
+          "from": 3445,
+          "to": 3577,
+          "match": 1.0
+        },
+        {
+          "start": 758.91,
+          "end": 766.45,
+          "paragraph": 1,
+          "from": 3577,
+          "to": 3704,
+          "match": 0.958
+        },
+        {
+          "start": 766.45,
+          "end": 776.7,
+          "paragraph": 1,
+          "from": 3704,
+          "to": 3839,
+          "match": 0.958
+        },
+        {
+          "start": 776.7,
+          "end": 788.89,
+          "paragraph": 1,
+          "from": 3839,
+          "to": 3994,
+          "match": 0.75
+        },
+        {
+          "start": 788.89,
+          "end": 799.08,
+          "paragraph": 1,
+          "from": 3994,
+          "to": 4135,
+          "match": 0.917
+        },
+        {
+          "start": 799.08,
+          "end": 808.98,
+          "paragraph": 1,
+          "from": 4135,
+          "to": 4288,
+          "match": 0.958
+        },
+        {
+          "start": 808.98,
+          "end": 817.68,
+          "paragraph": 1,
+          "from": 4288,
+          "to": 4411,
+          "match": 0.917
+        },
+        {
+          "start": 817.68,
+          "end": 826.76,
+          "paragraph": 1,
+          "from": 4411,
+          "to": 4559,
+          "match": 0.958
+        },
+        {
+          "start": 826.76,
+          "end": 838.33,
+          "paragraph": 1,
+          "from": 4559,
+          "to": 4702,
+          "match": 0.958
+        },
+        {
+          "start": 838.33,
+          "end": 848.53,
+          "paragraph": 1,
+          "from": 4702,
+          "to": 4884,
+          "match": 0.833
+        },
+        {
+          "start": 848.53,
+          "end": 858.12,
+          "paragraph": 1,
+          "from": 4884,
+          "to": 5027,
+          "match": 0.917
+        },
+        {
+          "start": 858.12,
+          "end": 867.36,
+          "paragraph": 1,
+          "from": 5027,
+          "to": 5151,
+          "match": 0.958
+        },
+        {
+          "start": 867.36,
+          "end": 879.65,
+          "paragraph": 1,
+          "from": 5151,
+          "to": 5294,
+          "match": 0.958
+        },
+        {
+          "start": 879.65,
+          "end": 890.37,
+          "paragraph": 1,
+          "from": 5294,
+          "to": 5440,
+          "match": 1.0
+        },
+        {
+          "start": 890.37,
+          "end": 903.61,
+          "paragraph": 1,
+          "from": 5440,
+          "to": 5604,
+          "match": 0.833
+        },
+        {
+          "start": 903.61,
+          "end": 914.09,
+          "paragraph": 1,
+          "from": 5604,
+          "to": 5774,
+          "match": 0.958
+        },
+        {
+          "start": 914.09,
+          "end": 924.38,
+          "paragraph": 1,
+          "from": 5774,
+          "to": 5924,
+          "match": 1.0
+        },
+        {
+          "start": 924.38,
+          "end": 933.81,
+          "paragraph": 1,
+          "from": 5924,
+          "to": 6050,
+          "match": 1.0
+        },
+        {
+          "start": 933.81,
+          "end": 946.0,
+          "paragraph": 2,
+          "from": 0,
+          "to": 168,
+          "match": 0.958
+        },
+        {
+          "start": 946.0,
+          "end": 957.83,
+          "paragraph": 2,
+          "from": 168,
+          "to": 325,
+          "match": 1.0
+        },
+        {
+          "start": 957.83,
+          "end": 970.71,
+          "paragraph": 2,
+          "from": 325,
+          "to": 489,
+          "match": 0.833
+        },
+        {
+          "start": 970.71,
+          "end": 981.88,
+          "paragraph": 2,
+          "from": 489,
+          "to": 635,
+          "match": 0.875
+        },
+        {
+          "start": 981.88,
+          "end": 990.72,
+          "paragraph": 2,
+          "from": 635,
+          "to": 772,
+          "match": 1.0
+        },
+        {
+          "start": 990.72,
+          "end": 1002.58,
+          "paragraph": 2,
+          "from": 772,
+          "to": 926,
+          "match": 1.0
+        },
+        {
+          "start": 1002.58,
+          "end": 1004.85,
+          "paragraph": 2,
+          "from": 926,
+          "to": 948,
+          "match": 1.0
+        },
+        {
+          "start": 1004.85,
+          "end": 1015.56,
+          "paragraph": 3,
+          "from": 0,
+          "to": 126,
+          "match": 0.947
+        },
+        {
+          "start": 1015.56,
+          "end": 1029.25,
+          "paragraph": 4,
+          "from": 0,
+          "to": 144,
+          "match": 1.0
+        },
+        {
+          "start": 1029.25,
+          "end": 1039.46,
+          "paragraph": 4,
+          "from": 144,
+          "to": 285,
+          "match": 0.917
+        },
+        {
+          "start": 1039.46,
+          "end": 1050.5,
+          "paragraph": 4,
+          "from": 285,
+          "to": 424,
+          "match": 0.875
+        },
+        {
+          "start": 1050.5,
+          "end": 1061.17,
+          "paragraph": 4,
+          "from": 424,
+          "to": 560,
+          "match": 0.917
+        },
+        {
+          "start": 1061.17,
+          "end": 1070.92,
+          "paragraph": 4,
+          "from": 560,
+          "to": 693,
+          "match": 1.0
+        },
+        {
+          "start": 1070.92,
+          "end": 1081.43,
+          "paragraph": 4,
+          "from": 693,
+          "to": 821,
+          "match": 0.958
+        },
+        {
+          "start": 1081.43,
+          "end": 1089.24,
+          "paragraph": 4,
+          "from": 821,
+          "to": 923,
+          "match": 1.0
+        },
+        {
+          "start": 1089.24,
+          "end": 1099.65,
+          "paragraph": 5,
+          "from": 0,
+          "to": 140,
+          "match": 1.0
+        },
+        {
+          "start": 1099.65,
+          "end": 1107.92,
+          "paragraph": 5,
+          "from": 140,
+          "to": 283,
+          "match": 0.917
+        },
+        {
+          "start": 1107.92,
+          "end": 1117.67,
+          "paragraph": 5,
+          "from": 283,
+          "to": 424,
+          "match": 0.875
+        },
+        {
+          "start": 1117.67,
+          "end": 1126.02,
+          "paragraph": 5,
+          "from": 424,
+          "to": 545,
+          "match": 0.917
+        },
+        {
+          "start": 1126.02,
+          "end": 1135.05,
+          "paragraph": 5,
+          "from": 545,
+          "to": 680,
+          "match": 0.917
+        },
+        {
+          "start": 1135.05,
+          "end": 1142.96,
+          "paragraph": 5,
+          "from": 680,
+          "to": 827,
+          "match": 0.917
+        },
+        {
+          "start": 1142.96,
+          "end": 1151.92,
+          "paragraph": 5,
+          "from": 827,
+          "to": 967,
+          "match": 0.958
+        },
+        {
+          "start": 1151.92,
+          "end": 1161.11,
+          "paragraph": 5,
+          "from": 967,
+          "to": 1108,
+          "match": 1.0
+        },
+        {
+          "start": 1161.11,
+          "end": 1171.9,
+          "paragraph": 5,
+          "from": 1108,
+          "to": 1268,
+          "match": 0.875
+        },
+        {
+          "start": 1171.9,
+          "end": 1182.0,
+          "paragraph": 5,
+          "from": 1268,
+          "to": 1420,
+          "match": 0.958
+        },
+        {
+          "start": 1182.0,
+          "end": 1191.33,
+          "paragraph": 5,
+          "from": 1420,
+          "to": 1579,
+          "match": 1.0
+        },
+        {
+          "start": 1191.33,
+          "end": 1198.7,
+          "paragraph": 5,
+          "from": 1579,
+          "to": 1685,
+          "match": 0.95
+        },
+        {
+          "start": 1198.7,
+          "end": 1208.26,
+          "paragraph": 6,
+          "from": 0,
+          "to": 143,
+          "match": 0.958
+        },
+        {
+          "start": 1208.26,
+          "end": 1217.97,
+          "paragraph": 6,
+          "from": 143,
+          "to": 311,
+          "match": 0.875
+        },
+        {
+          "start": 1217.97,
+          "end": 1227.6,
+          "paragraph": 6,
+          "from": 311,
+          "to": 434,
+          "match": 1.0
+        },
+        {
+          "start": 1227.6,
+          "end": 1237.4,
+          "paragraph": 6,
+          "from": 434,
+          "to": 596,
+          "match": 0.958
+        },
+        {
+          "start": 1237.4,
+          "end": 1248.13,
+          "paragraph": 6,
+          "from": 596,
+          "to": 744,
+          "match": 0.833
+        },
+        {
+          "start": 1248.13,
+          "end": 1254.18,
+          "paragraph": 6,
+          "from": 744,
+          "to": 816,
+          "match": 0.929
+        },
+        {
+          "start": 1254.18,
+          "end": 1265.07,
+          "paragraph": 7,
+          "from": 0,
+          "to": 162,
+          "match": 0.958
+        },
+        {
+          "start": 1265.07,
+          "end": 1274.67,
+          "paragraph": 7,
+          "from": 162,
+          "to": 295,
+          "match": 0.917
+        },
+        {
+          "start": 1274.67,
+          "end": 1285.61,
+          "paragraph": 7,
+          "from": 295,
+          "to": 453,
+          "match": 0.917
+        },
+        {
+          "start": 1285.61,
+          "end": 1294.38,
+          "paragraph": 7,
+          "from": 453,
+          "to": 582,
+          "match": 0.958
+        },
+        {
+          "start": 1294.38,
+          "end": 1302.46,
+          "paragraph": 7,
+          "from": 582,
+          "to": 716,
+          "match": 0.917
+        },
+        {
+          "start": 1302.46,
+          "end": 1313.81,
+          "paragraph": 7,
+          "from": 716,
+          "to": 877,
+          "match": 0.917
+        },
+        {
+          "start": 1313.81,
+          "end": 1322.31,
+          "paragraph": 7,
+          "from": 877,
+          "to": 1030,
+          "match": 1.0
+        },
+        {
+          "start": 1322.31,
+          "end": 1330.71,
+          "paragraph": 7,
+          "from": 1030,
+          "to": 1168,
+          "match": 1.0
+        },
+        {
+          "start": 1330.71,
+          "end": 1340.46,
+          "paragraph": 7,
+          "from": 1168,
+          "to": 1323,
+          "match": 0.917
+        },
+        {
+          "start": 1340.46,
+          "end": 1348.86,
+          "paragraph": 7,
+          "from": 1323,
+          "to": 1454,
+          "match": 0.958
+        },
+        {
+          "start": 1348.86,
+          "end": 1359.52,
+          "paragraph": 7,
+          "from": 1454,
+          "to": 1601,
+          "match": 0.958
+        },
+        {
+          "start": 1359.52,
+          "end": 1369.28,
+          "paragraph": 7,
+          "from": 1601,
+          "to": 1762,
+          "match": 0.792
+        },
+        {
+          "start": 1369.28,
+          "end": 1378.25,
+          "paragraph": 7,
+          "from": 1762,
+          "to": 1925,
+          "match": 0.958
+        },
+        {
+          "start": 1378.25,
+          "end": 1388.47,
+          "paragraph": 7,
+          "from": 1925,
+          "to": 2086,
+          "match": 0.833
+        },
+        {
+          "start": 1388.47,
+          "end": 1396.36,
+          "paragraph": 7,
+          "from": 2086,
+          "to": 2238,
+          "match": 0.958
+        },
+        {
+          "start": 1396.36,
+          "end": 1404.97,
+          "paragraph": 7,
+          "from": 2238,
+          "to": 2365,
+          "match": 0.958
+        },
+        {
+          "start": 1404.97,
+          "end": 1413.55,
+          "paragraph": 7,
+          "from": 2365,
+          "to": 2498,
+          "match": 0.792
+        },
+        {
+          "start": 1413.55,
+          "end": 1423.18,
+          "paragraph": 7,
+          "from": 2498,
+          "to": 2646,
+          "match": 0.958
+        },
+        {
+          "start": 1423.18,
+          "end": 1432.19,
+          "paragraph": 7,
+          "from": 2646,
+          "to": 2796,
+          "match": 0.958
+        },
+        {
+          "start": 1432.19,
+          "end": 1443.34,
+          "paragraph": 7,
+          "from": 2796,
+          "to": 2941,
+          "match": 1.0
+        },
+        {
+          "start": 1443.34,
+          "end": 1454.8,
+          "paragraph": 7,
+          "from": 2941,
+          "to": 3097,
+          "match": 0.875
+        },
+        {
+          "start": 1454.8,
+          "end": 1464.11,
+          "paragraph": 7,
+          "from": 3097,
+          "to": 3245,
+          "match": 0.958
+        },
+        {
+          "start": 1464.11,
+          "end": 1473.63,
+          "paragraph": 7,
+          "from": 3245,
+          "to": 3400,
+          "match": 0.917
+        },
+        {
+          "start": 1473.63,
+          "end": 1483.18,
+          "paragraph": 7,
+          "from": 3400,
+          "to": 3560,
+          "match": 1.0
+        },
+        {
+          "start": 1483.18,
+          "end": 1491.7,
+          "paragraph": 7,
+          "from": 3560,
+          "to": 3705,
+          "match": 0.833
+        },
+        {
+          "start": 1491.7,
+          "end": 1499.96,
+          "paragraph": 7,
+          "from": 3705,
+          "to": 3848,
+          "match": 0.917
+        },
+        {
+          "start": 1499.96,
+          "end": 1510.28,
+          "paragraph": 7,
+          "from": 3848,
+          "to": 3999,
+          "match": 0.875
+        },
+        {
+          "start": 1510.28,
+          "end": 1518.45,
+          "paragraph": 7,
+          "from": 3999,
+          "to": 4124,
+          "match": 1.0
+        },
+        {
+          "start": 1518.45,
+          "end": 1526.55,
+          "paragraph": 7,
+          "from": 4124,
+          "to": 4269,
+          "match": 0.75
+        },
+        {
+          "start": 1526.55,
+          "end": 1535.45,
+          "paragraph": 7,
+          "from": 4269,
+          "to": 4424,
+          "match": 0.917
+        },
+        {
+          "start": 1535.45,
+          "end": 1543.84,
+          "paragraph": 7,
+          "from": 4424,
+          "to": 4552,
+          "match": 0.958
+        },
+        {
+          "start": 1543.84,
+          "end": 1553.6,
+          "paragraph": 7,
+          "from": 4552,
+          "to": 4701,
+          "match": 0.958
+        },
+        {
+          "start": 1553.6,
+          "end": 1564.34,
+          "paragraph": 7,
+          "from": 4701,
+          "to": 4858,
+          "match": 0.833
+        },
+        {
+          "start": 1564.34,
+          "end": 1574.1,
+          "paragraph": 7,
+          "from": 4858,
+          "to": 5013,
+          "match": 0.917
+        },
+        {
+          "start": 1574.1,
+          "end": 1583.58,
+          "paragraph": 7,
+          "from": 5013,
+          "to": 5154,
+          "match": 0.917
+        },
+        {
+          "start": 1583.58,
+          "end": 1596.4,
+          "paragraph": 7,
+          "from": 5154,
+          "to": 5304,
+          "match": 1.0
+        },
+        {
+          "start": 1596.4,
+          "end": 1606.73,
+          "paragraph": 7,
+          "from": 5304,
+          "to": 5451,
+          "match": 1.0
+        },
+        {
+          "start": 1606.73,
+          "end": 1618.67,
+          "paragraph": 7,
+          "from": 5451,
+          "to": 5588,
+          "match": 0.917
+        },
+        {
+          "start": 1618.67,
+          "end": 1628.54,
+          "paragraph": 7,
+          "from": 5588,
+          "to": 5722,
+          "match": 0.958
+        },
+        {
+          "start": 1628.54,
+          "end": 1638.79,
+          "paragraph": 7,
+          "from": 5722,
+          "to": 5860,
+          "match": 0.958
+        },
+        {
+          "start": 1638.79,
+          "end": 1649.2,
+          "paragraph": 7,
+          "from": 5860,
+          "to": 6001,
+          "match": 0.917
+        },
+        {
+          "start": 1649.2,
+          "end": 1661.13,
+          "paragraph": 7,
+          "from": 6001,
+          "to": 6153,
+          "match": 0.917
+        },
+        {
+          "start": 1661.13,
+          "end": 1672.09,
+          "paragraph": 7,
+          "from": 6153,
+          "to": 6289,
+          "match": 1.0
+        },
+        {
+          "start": 1672.09,
+          "end": 1678.85,
+          "paragraph": 7,
+          "from": 6289,
+          "to": 6425,
+          "match": 1.0
+        },
+        {
+          "start": 1678.85,
+          "end": 1688.86,
+          "paragraph": 7,
+          "from": 6425,
+          "to": 6555,
+          "match": 0.875
+        },
+        {
+          "start": 1688.86,
+          "end": 1697.28,
+          "paragraph": 7,
+          "from": 6555,
+          "to": 6688,
+          "match": 1.0
+        },
+        {
+          "start": 1697.28,
+          "end": 1706.84,
+          "paragraph": 7,
+          "from": 6688,
+          "to": 6828,
+          "match": 0.917
+        },
+        {
+          "start": 1706.84,
+          "end": 1716.96,
+          "paragraph": 7,
+          "from": 6828,
+          "to": 6976,
+          "match": 1.0
+        },
+        {
+          "start": 1716.96,
+          "end": 1730.28,
+          "paragraph": 7,
+          "from": 6976,
+          "to": 7104,
+          "match": 1.0
+        },
+        {
+          "start": 1730.28,
+          "end": 1730.71,
+          "paragraph": 7,
+          "from": 7104,
+          "to": 7114,
+          "match": 1.0
+        },
+        {
+          "start": 1730.71,
+          "end": 1740.17,
+          "paragraph": 8,
+          "from": 0,
+          "to": 139,
+          "match": 0.917
+        },
+        {
+          "start": 1740.17,
+          "end": 1750.76,
+          "paragraph": 8,
+          "from": 139,
+          "to": 283,
+          "match": 1.0
+        },
+        {
+          "start": 1750.76,
+          "end": 1759.98,
+          "paragraph": 8,
+          "from": 283,
+          "to": 432,
+          "match": 0.875
+        },
+        {
+          "start": 1759.98,
+          "end": 1769.17,
+          "paragraph": 8,
+          "from": 432,
+          "to": 566,
+          "match": 0.875
+        },
+        {
+          "start": 1769.17,
+          "end": 1778.86,
+          "paragraph": 8,
+          "from": 566,
+          "to": 697,
+          "match": 1.0
+        },
+        {
+          "start": 1778.86,
+          "end": 1788.7,
+          "paragraph": 8,
+          "from": 697,
+          "to": 854,
+          "match": 1.0
+        },
+        {
+          "start": 1788.7,
+          "end": 1799.79,
+          "paragraph": 8,
+          "from": 854,
+          "to": 996,
+          "match": 0.917
+        },
+        {
+          "start": 1799.79,
+          "end": 1808.92,
+          "paragraph": 8,
+          "from": 996,
+          "to": 1139,
+          "match": 0.917
+        },
+        {
+          "start": 1808.92,
+          "end": 1819.18,
+          "paragraph": 8,
+          "from": 1139,
+          "to": 1301,
+          "match": 1.0
+        },
+        {
+          "start": 1819.18,
+          "end": 1828.68,
+          "paragraph": 8,
+          "from": 1301,
+          "to": 1443,
+          "match": 0.917
+        },
+        {
+          "start": 1828.68,
+          "end": 1838.7,
+          "paragraph": 8,
+          "from": 1443,
+          "to": 1593,
+          "match": 0.917
+        },
+        {
+          "start": 1838.7,
+          "end": 1848.73,
+          "paragraph": 8,
+          "from": 1593,
+          "to": 1729,
+          "match": 0.917
+        },
+        {
+          "start": 1848.73,
+          "end": 1862.49,
+          "paragraph": 8,
+          "from": 1729,
+          "to": 1867,
+          "match": 0.917
+        },
+        {
+          "start": 1862.49,
+          "end": 1872.41,
+          "paragraph": 8,
+          "from": 1867,
+          "to": 2017,
+          "match": 0.958
+        },
+        {
+          "start": 1872.41,
+          "end": 1882.04,
+          "paragraph": 8,
+          "from": 2017,
+          "to": 2170,
+          "match": 0.917
+        },
+        {
+          "start": 1882.04,
+          "end": 1893.56,
+          "paragraph": 8,
+          "from": 2170,
+          "to": 2311,
+          "match": 0.917
+        },
+        {
+          "start": 1893.56,
+          "end": 1904.3,
+          "paragraph": 8,
+          "from": 2311,
+          "to": 2455,
+          "match": 0.833
+        },
+        {
+          "start": 1904.3,
+          "end": 1916.46,
+          "paragraph": 8,
+          "from": 2455,
+          "to": 2599,
+          "match": 1.0
+        },
+        {
+          "start": 1916.46,
+          "end": 1924.4,
+          "paragraph": 8,
+          "from": 2599,
+          "to": 2725,
+          "match": 0.917
+        },
+        {
+          "start": 1924.4,
+          "end": 1934.45,
+          "paragraph": 8,
+          "from": 2725,
+          "to": 2886,
+          "match": 1.0
+        },
+        {
+          "start": 1934.45,
+          "end": 1945.17,
+          "paragraph": 8,
+          "from": 2886,
+          "to": 3026,
+          "match": 0.958
+        },
+        {
+          "start": 1945.17,
+          "end": 1953.67,
+          "paragraph": 8,
+          "from": 3026,
+          "to": 3148,
+          "match": 0.95
+        },
+        {
+          "start": 1953.67,
+          "end": 1963.31,
+          "paragraph": 9,
+          "from": 0,
+          "to": 135,
+          "match": 1.0
+        },
+        {
+          "start": 1963.31,
+          "end": 1972.89,
+          "paragraph": 9,
+          "from": 135,
+          "to": 286,
+          "match": 0.958
+        },
+        {
+          "start": 1972.89,
+          "end": 1984.37,
+          "paragraph": 9,
+          "from": 286,
+          "to": 434,
+          "match": 1.0
+        },
+        {
+          "start": 1984.37,
+          "end": 1993.33,
+          "paragraph": 9,
+          "from": 434,
+          "to": 568,
+          "match": 0.917
+        },
+        {
+          "start": 1993.33,
+          "end": 2002.71,
+          "paragraph": 9,
+          "from": 568,
+          "to": 725,
+          "match": 0.833
+        },
+        {
+          "start": 2002.71,
+          "end": 2004.11,
+          "paragraph": 9,
+          "from": 725,
+          "to": 739,
+          "match": 1.0
+        },
+        {
+          "start": 2004.11,
+          "end": 2014.81,
+          "paragraph": 10,
+          "from": 0,
+          "to": 153,
+          "match": 0.958
+        },
+        {
+          "start": 2014.81,
+          "end": 2025.03,
+          "paragraph": 10,
+          "from": 153,
+          "to": 316,
+          "match": 0.958
+        },
+        {
+          "start": 2025.03,
+          "end": 2034.99,
+          "paragraph": 10,
+          "from": 316,
+          "to": 470,
+          "match": 1.0
+        },
+        {
+          "start": 2034.99,
+          "end": 2044.74,
+          "paragraph": 10,
+          "from": 470,
+          "to": 611,
+          "match": 0.958
+        },
+        {
+          "start": 2044.74,
+          "end": 2053.33,
+          "paragraph": 10,
+          "from": 611,
+          "to": 745,
+          "match": 0.75
+        },
+        {
+          "start": 2053.33,
+          "end": 2065.08,
+          "paragraph": 10,
+          "from": 745,
+          "to": 889,
+          "match": 0.875
+        },
+        {
+          "start": 2065.08,
+          "end": 2074.29,
+          "paragraph": 10,
+          "from": 889,
+          "to": 1027,
+          "match": 0.917
+        },
+        {
+          "start": 2074.29,
+          "end": 2082.78,
+          "paragraph": 10,
+          "from": 1027,
+          "to": 1168,
+          "match": 0.917
+        },
+        {
+          "start": 2082.78,
+          "end": 2092.63,
+          "paragraph": 10,
+          "from": 1168,
+          "to": 1314,
+          "match": 0.833
+        },
+        {
+          "start": 2092.63,
+          "end": 2101.99,
+          "paragraph": 10,
+          "from": 1314,
+          "to": 1451,
+          "match": 0.958
+        },
+        {
+          "start": 2101.99,
+          "end": 2107.31,
+          "paragraph": 10,
+          "from": 1451,
+          "to": 1535,
+          "match": 1.0
+        },
+        {
+          "start": 2107.31,
+          "end": 2117.46,
+          "paragraph": 11,
+          "from": 0,
+          "to": 137,
+          "match": 1.0
+        },
+        {
+          "start": 2117.46,
+          "end": 2127.85,
+          "paragraph": 11,
+          "from": 137,
+          "to": 274,
+          "match": 0.917
+        },
+        {
+          "start": 2127.85,
+          "end": 2139.84,
+          "paragraph": 11,
+          "from": 274,
+          "to": 442,
+          "match": 1.0
+        },
+        {
+          "start": 2139.84,
+          "end": 2148.98,
+          "paragraph": 11,
+          "from": 442,
+          "to": 581,
+          "match": 1.0
+        },
+        {
+          "start": 2148.98,
+          "end": 2159.62,
+          "paragraph": 11,
+          "from": 581,
+          "to": 747,
+          "match": 0.875
+        },
+        {
+          "start": 2159.62,
+          "end": 2170.94,
+          "paragraph": 11,
+          "from": 747,
+          "to": 892,
+          "match": 1.0
+        },
+        {
+          "start": 2170.94,
+          "end": 2179.37,
+          "paragraph": 11,
+          "from": 892,
+          "to": 1027,
+          "match": 0.875
+        },
+        {
+          "start": 2179.37,
+          "end": 2187.77,
+          "paragraph": 11,
+          "from": 1027,
+          "to": 1159,
+          "match": 0.875
+        },
+        {
+          "start": 2187.77,
+          "end": 2196.26,
+          "paragraph": 11,
+          "from": 1159,
+          "to": 1292,
+          "match": 0.875
+        },
+        {
+          "start": 2196.26,
+          "end": 2197.56,
+          "paragraph": 11,
+          "from": 1292,
+          "to": 1307,
+          "match": 1.0
+        },
+        {
+          "start": 2197.56,
+          "end": 2204.43,
+          "paragraph": 12,
+          "from": 0,
+          "to": 77,
+          "match": 0.733
+        },
+        {
+          "start": 2204.43,
+          "end": 2214.6,
+          "paragraph": 13,
+          "from": 0,
+          "to": 121,
+          "match": 0.958
+        },
+        {
+          "start": 2214.6,
+          "end": 2223.62,
+          "paragraph": 13,
+          "from": 121,
+          "to": 284,
+          "match": 0.875
+        },
+        {
+          "start": 2223.62,
+          "end": 2231.64,
+          "paragraph": 13,
+          "from": 284,
+          "to": 412,
+          "match": 1.0
+        },
+        {
+          "start": 2231.64,
+          "end": 2240.24,
+          "paragraph": 13,
+          "from": 412,
+          "to": 549,
+          "match": 0.917
+        },
+        {
+          "start": 2240.24,
+          "end": 2251.27,
+          "paragraph": 13,
+          "from": 549,
+          "to": 679,
+          "match": 1.0
+        },
+        {
+          "start": 2251.27,
+          "end": 2260.18,
+          "paragraph": 13,
+          "from": 679,
+          "to": 805,
+          "match": 0.917
+        },
+        {
+          "start": 2260.18,
+          "end": 2267.52,
+          "paragraph": 13,
+          "from": 805,
+          "to": 931,
+          "match": 0.875
+        },
+        {
+          "start": 2267.52,
+          "end": 2272.81,
+          "paragraph": 13,
+          "from": 931,
+          "to": 1056,
+          "match": 0.583
+        },
+        {
+          "start": 2272.81,
+          "end": 2280.67,
+          "paragraph": 13,
+          "from": 1076,
+          "to": 1193,
+          "match": 0.917
+        },
+        {
+          "start": 2280.67,
+          "end": 2290.61,
+          "paragraph": 13,
+          "from": 1193,
+          "to": 1317,
+          "match": 0.917
+        },
+        {
+          "start": 2290.61,
+          "end": 2299.62,
+          "paragraph": 13,
+          "from": 1317,
+          "to": 1436,
+          "match": 0.958
+        },
+        {
+          "start": 2299.62,
+          "end": 2308.83,
+          "paragraph": 13,
+          "from": 1436,
+          "to": 1562,
+          "match": 0.958
+        },
+        {
+          "start": 2308.83,
+          "end": 2318.8,
+          "paragraph": 13,
+          "from": 1562,
+          "to": 1691,
+          "match": 0.875
+        },
+        {
+          "start": 2318.8,
+          "end": 2328.09,
+          "paragraph": 13,
+          "from": 1691,
+          "to": 1823,
+          "match": 1.0
+        },
+        {
+          "start": 2328.09,
+          "end": 2334.8,
+          "paragraph": 13,
+          "from": 1823,
+          "to": 1904,
+          "match": 0.929
+        },
+        {
+          "start": 2334.8,
+          "end": 2344.23,
+          "paragraph": 14,
+          "from": 0,
+          "to": 151,
+          "match": 0.917
+        },
+        {
+          "start": 2344.23,
+          "end": 2352.12,
+          "paragraph": 14,
+          "from": 151,
+          "to": 276,
+          "match": 0.875
+        },
+        {
+          "start": 2352.12,
+          "end": 2366.52,
+          "paragraph": 14,
+          "from": 276,
+          "to": 415,
+          "match": 0.958
+        },
+        {
+          "start": 2366.52,
+          "end": 2376.83,
+          "paragraph": 14,
+          "from": 415,
+          "to": 543,
+          "match": 0.833
+        },
+        {
+          "start": 2376.83,
+          "end": 2386.54,
+          "paragraph": 14,
+          "from": 543,
+          "to": 665,
+          "match": 0.917
+        },
+        {
+          "start": 2386.54,
+          "end": 2394.89,
+          "paragraph": 14,
+          "from": 665,
+          "to": 806,
+          "match": 0.875
+        },
+        {
+          "start": 2394.89,
+          "end": 2403.24,
+          "paragraph": 14,
+          "from": 806,
+          "to": 942,
+          "match": 0.958
+        },
+        {
+          "start": 2403.24,
+          "end": 2413.3,
+          "paragraph": 14,
+          "from": 942,
+          "to": 1075,
+          "match": 0.958
+        },
+        {
+          "start": 2413.3,
+          "end": 2423.97,
+          "paragraph": 14,
+          "from": 1075,
+          "to": 1207,
+          "match": 0.917
+        },
+        {
+          "start": 2423.97,
+          "end": 2433.2,
+          "paragraph": 14,
+          "from": 1207,
+          "to": 1359,
+          "match": 0.958
+        },
+        {
+          "start": 2433.2,
+          "end": 2444.52,
+          "paragraph": 14,
+          "from": 1359,
+          "to": 1492,
+          "match": 1.0
+        },
+        {
+          "start": 2444.52,
+          "end": 2453.91,
+          "paragraph": 14,
+          "from": 1492,
+          "to": 1637,
+          "match": 1.0
+        },
+        {
+          "start": 2453.91,
+          "end": 2461.01,
+          "paragraph": 14,
+          "from": 1637,
+          "to": 1765,
+          "match": 0.75
+        },
+        {
+          "start": 2461.01,
+          "end": 2471.8,
+          "paragraph": 14,
+          "from": 1765,
+          "to": 1885,
+          "match": 1.0
+        },
+        {
+          "start": 2471.8,
+          "end": 2482.59,
+          "paragraph": 14,
+          "from": 1885,
+          "to": 2015,
+          "match": 0.875
+        },
+        {
+          "start": 2482.59,
+          "end": 2495.31,
+          "paragraph": 14,
+          "from": 2015,
+          "to": 2156,
+          "match": 1.0
+        },
+        {
+          "start": 2495.31,
+          "end": 2506.38,
+          "paragraph": 14,
+          "from": 2156,
+          "to": 2315,
+          "match": 0.917
+        },
+        {
+          "start": 2506.38,
+          "end": 2513.91,
+          "paragraph": 14,
+          "from": 2315,
+          "to": 2454,
+          "match": 0.875
+        },
+        {
+          "start": 2513.91,
+          "end": 2523.92,
+          "paragraph": 14,
+          "from": 2454,
+          "to": 2582,
+          "match": 0.958
+        },
+        {
+          "start": 2523.92,
+          "end": 2533.11,
+          "paragraph": 14,
+          "from": 2582,
+          "to": 2724,
+          "match": 0.917
+        },
+        {
+          "start": 2533.11,
+          "end": 2544.76,
+          "paragraph": 14,
+          "from": 2724,
+          "to": 2864,
+          "match": 0.875
+        },
+        {
+          "start": 2544.76,
+          "end": 2556.36,
+          "paragraph": 14,
+          "from": 2864,
+          "to": 2985,
+          "match": 0.958
+        },
+        {
+          "start": 2556.36,
+          "end": 2566.85,
+          "paragraph": 14,
+          "from": 2985,
+          "to": 3120,
+          "match": 0.958
+        },
+        {
+          "start": 2566.85,
+          "end": 2567.3,
+          "paragraph": 14,
+          "from": 3120,
+          "to": 3126,
+          "match": 1.0
+        },
+        {
+          "start": 2567.3,
+          "end": 2577.6,
+          "paragraph": 15,
+          "from": 0,
+          "to": 144,
+          "match": 0.917
+        },
+        {
+          "start": 2577.6,
+          "end": 2587.4,
+          "paragraph": 15,
+          "from": 144,
+          "to": 289,
+          "match": 0.955
+        },
+        {
+          "start": 2587.4,
+          "end": 2598.15,
+          "paragraph": 16,
+          "from": 0,
+          "to": 144,
+          "match": 1.0
+        },
+        {
+          "start": 2598.15,
+          "end": 2608.06,
+          "paragraph": 16,
+          "from": 144,
+          "to": 283,
+          "match": 1.0
+        },
+        {
+          "start": 2608.06,
+          "end": 2617.35,
+          "paragraph": 16,
+          "from": 283,
+          "to": 437,
+          "match": 1.0
+        },
+        {
+          "start": 2617.35,
+          "end": 2630.24,
+          "paragraph": 16,
+          "from": 437,
+          "to": 573,
+          "match": 0.875
+        },
+        {
+          "start": 2630.24,
+          "end": 2639.66,
+          "paragraph": 16,
+          "from": 573,
+          "to": 711,
+          "match": 0.958
+        },
+        {
+          "start": 2639.66,
+          "end": 2650.64,
+          "paragraph": 16,
+          "from": 711,
+          "to": 842,
+          "match": 0.958
+        },
+        {
+          "start": 2650.64,
+          "end": 2659.4,
+          "paragraph": 16,
+          "from": 842,
+          "to": 952,
+          "match": 0.9
+        },
+        {
+          "start": 2659.4,
+          "end": 2670.67,
+          "paragraph": 17,
+          "from": 0,
+          "to": 155,
+          "match": 0.958
+        },
+        {
+          "start": 2670.67,
+          "end": 2680.52,
+          "paragraph": 17,
+          "from": 155,
+          "to": 288,
+          "match": 0.958
+        },
+        {
+          "start": 2680.52,
+          "end": 2692.61,
+          "paragraph": 17,
+          "from": 288,
+          "to": 417,
+          "match": 0.708
+        },
+        {
+          "start": 2692.61,
+          "end": 2705.82,
+          "paragraph": 17,
+          "from": 417,
+          "to": 571,
+          "match": 0.792
+        },
+        {
+          "start": 2705.82,
+          "end": 2717.13,
+          "paragraph": 17,
+          "from": 571,
+          "to": 722,
+          "match": 0.958
+        },
+        {
+          "start": 2717.13,
+          "end": 2723.78,
+          "paragraph": 17,
+          "from": 722,
+          "to": 861,
+          "match": 0.958
+        },
+        {
+          "start": 2723.78,
+          "end": 2734.5,
+          "paragraph": 17,
+          "from": 861,
+          "to": 1006,
+          "match": 0.917
+        },
+        {
+          "start": 2734.5,
+          "end": 2736.28,
+          "paragraph": 17,
+          "from": 1006,
+          "to": 1027,
+          "match": 0.75
+        },
+        {
+          "start": 2736.28,
+          "end": 2743.3,
+          "paragraph": 18,
+          "from": 0,
+          "to": 129,
+          "match": 0.958
+        },
+        {
+          "start": 2743.3,
+          "end": 2753.64,
+          "paragraph": 18,
+          "from": 129,
+          "to": 277,
+          "match": 0.917
+        },
+        {
+          "start": 2753.64,
+          "end": 2762.02,
+          "paragraph": 18,
+          "from": 277,
+          "to": 405,
+          "match": 0.917
+        },
+        {
+          "start": 2762.02,
+          "end": 2772.56,
+          "paragraph": 18,
+          "from": 405,
+          "to": 563,
+          "match": 0.917
+        },
+        {
+          "start": 2772.56,
+          "end": 2775.84,
+          "paragraph": 18,
+          "from": 563,
+          "to": 587,
+          "match": 1.0
+        },
+        {
+          "start": 2775.84,
+          "end": 2789.45,
+          "paragraph": 19,
+          "from": 0,
+          "to": 160,
+          "match": 0.875
+        },
+        {
+          "start": 2789.45,
+          "end": 2800.07,
+          "paragraph": 19,
+          "from": 160,
+          "to": 331,
+          "match": 0.917
+        },
+        {
+          "start": 2800.07,
+          "end": 2810.15,
+          "paragraph": 19,
+          "from": 331,
+          "to": 477,
+          "match": 0.917
+        },
+        {
+          "start": 2810.15,
+          "end": 2819.48,
+          "paragraph": 19,
+          "from": 477,
+          "to": 628,
+          "match": 0.917
+        },
+        {
+          "start": 2819.48,
+          "end": 2829.56,
+          "paragraph": 19,
+          "from": 628,
+          "to": 781,
+          "match": 0.905
+        },
+        {
+          "start": 2829.56,
+          "end": 2841.35,
+          "paragraph": 20,
+          "from": 0,
+          "to": 144,
+          "match": 1.0
+        },
+        {
+          "start": 2841.35,
+          "end": 2853.68,
+          "paragraph": 20,
+          "from": 144,
+          "to": 289,
+          "match": 0.833
+        },
+        {
+          "start": 2853.68,
+          "end": 2862.44,
+          "paragraph": 20,
+          "from": 289,
+          "to": 418,
+          "match": 0.958
+        },
+        {
+          "start": 2862.44,
+          "end": 2872.61,
+          "paragraph": 20,
+          "from": 418,
+          "to": 560,
+          "match": 1.0
+        },
+        {
+          "start": 2872.61,
+          "end": 2883.86,
+          "paragraph": 20,
+          "from": 560,
+          "to": 729,
+          "match": 0.792
+        },
+        {
+          "start": 2883.86,
+          "end": 2892.4,
+          "paragraph": 20,
+          "from": 729,
+          "to": 819,
+          "match": 1.0
+        },
+        {
+          "start": 2892.4,
+          "end": 2904.36,
+          "paragraph": 21,
+          "from": 0,
+          "to": 131,
+          "match": 0.727
+        },
+        {
+          "start": 2904.36,
+          "end": 2914.95,
+          "paragraph": 22,
+          "from": 0,
+          "to": 141,
+          "match": 0.958
+        },
+        {
+          "start": 2914.95,
+          "end": 2924.2,
+          "paragraph": 22,
+          "from": 141,
+          "to": 279,
+          "match": 0.917
+        },
+        {
+          "start": 2924.2,
+          "end": 2934.45,
+          "paragraph": 22,
+          "from": 279,
+          "to": 412,
+          "match": 0.958
+        },
+        {
+          "start": 2934.45,
+          "end": 2943.0,
+          "paragraph": 22,
+          "from": 412,
+          "to": 573,
+          "match": 0.875
+        },
+        {
+          "start": 2943.0,
+          "end": 2952.35,
+          "paragraph": 22,
+          "from": 573,
+          "to": 697,
+          "match": 0.958
+        },
+        {
+          "start": 2952.35,
+          "end": 2961.86,
+          "paragraph": 22,
+          "from": 697,
+          "to": 855,
+          "match": 0.875
+        },
+        {
+          "start": 2961.86,
+          "end": 2974.22,
+          "paragraph": 22,
+          "from": 855,
+          "to": 1009,
+          "match": 0.917
+        },
+        {
+          "start": 2974.22,
+          "end": 2983.76,
+          "paragraph": 22,
+          "from": 1009,
+          "to": 1127,
+          "match": 0.958
+        },
+        {
+          "start": 2983.76,
+          "end": 2992.56,
+          "paragraph": 22,
+          "from": 1127,
+          "to": 1274,
+          "match": 1.0
+        },
+        {
+          "start": 2992.56,
+          "end": 3001.9,
+          "paragraph": 22,
+          "from": 1274,
+          "to": 1421,
+          "match": 0.958
+        },
+        {
+          "start": 3001.9,
+          "end": 3010.89,
+          "paragraph": 22,
+          "from": 1421,
+          "to": 1567,
+          "match": 0.917
+        },
+        {
+          "start": 3010.89,
+          "end": 3020.78,
+          "paragraph": 22,
+          "from": 1567,
+          "to": 1716,
+          "match": 1.0
+        },
+        {
+          "start": 3020.78,
+          "end": 3030.55,
+          "paragraph": 22,
+          "from": 1716,
+          "to": 1874,
+          "match": 0.958
+        },
+        {
+          "start": 3030.55,
+          "end": 3040.63,
+          "paragraph": 22,
+          "from": 1874,
+          "to": 2035,
+          "match": 0.875
+        },
+        {
+          "start": 3040.63,
+          "end": 3050.42,
+          "paragraph": 22,
+          "from": 2035,
+          "to": 2178,
+          "match": 0.917
+        },
+        {
+          "start": 3050.42,
+          "end": 3056.64,
+          "paragraph": 22,
+          "from": 2178,
+          "to": 2300,
+          "match": 0.792
+        },
+        {
+          "start": 3056.64,
+          "end": 3065.63,
+          "paragraph": 22,
+          "from": 2300,
+          "to": 2440,
+          "match": 0.875
+        },
+        {
+          "start": 3065.63,
+          "end": 3074.17,
+          "paragraph": 22,
+          "from": 2440,
+          "to": 2573,
+          "match": 0.875
+        },
+        {
+          "start": 3074.17,
+          "end": 3083.77,
+          "paragraph": 22,
+          "from": 2573,
+          "to": 2725,
+          "match": 0.875
+        },
+        {
+          "start": 3083.77,
+          "end": 3093.61,
+          "paragraph": 22,
+          "from": 2725,
+          "to": 2872,
+          "match": 1.0
+        },
+        {
+          "start": 3093.61,
+          "end": 3103.2,
+          "paragraph": 22,
+          "from": 2872,
+          "to": 3039,
+          "match": 1.0
+        },
+        {
+          "start": 3103.2,
+          "end": 3112.7,
+          "paragraph": 22,
+          "from": 3039,
+          "to": 3172,
+          "match": 0.958
+        },
+        {
+          "start": 3112.7,
+          "end": 3121.32,
+          "paragraph": 22,
+          "from": 3172,
+          "to": 3312,
+          "match": 0.958
+        },
+        {
+          "start": 3121.32,
+          "end": 3133.14,
+          "paragraph": 22,
+          "from": 3312,
+          "to": 3499,
+          "match": 1.0
+        },
+        {
+          "start": 3133.14,
+          "end": 3148.34,
+          "paragraph": 22,
+          "from": 3499,
+          "to": 3666,
+          "match": 0.875
+        },
+        {
+          "start": 3148.34,
+          "end": 3155.9,
+          "paragraph": 22,
+          "from": 3666,
+          "to": 3803,
+          "match": 0.833
+        },
+        {
+          "start": 3155.9,
+          "end": 3165.5,
+          "paragraph": 23,
+          "from": 0,
+          "to": 142,
+          "match": 0.875
+        },
+        {
+          "start": 3165.5,
+          "end": 3177.54,
+          "paragraph": 23,
+          "from": 142,
+          "to": 291,
+          "match": 0.917
+        },
+        {
+          "start": 3177.54,
+          "end": 3188.34,
+          "paragraph": 23,
+          "from": 291,
+          "to": 438,
+          "match": 1.0
+        },
+        {
+          "start": 3188.34,
+          "end": 3196.88,
+          "paragraph": 23,
+          "from": 438,
+          "to": 569,
+          "match": 1.0
+        },
+        {
+          "start": 3196.88,
+          "end": 3207.24,
+          "paragraph": 23,
+          "from": 569,
+          "to": 711,
+          "match": 1.0
+        },
+        {
+          "start": 3207.24,
+          "end": 3216.94,
+          "paragraph": 23,
+          "from": 711,
+          "to": 872,
+          "match": 0.958
+        },
+        {
+          "start": 3216.94,
+          "end": 3226.54,
+          "paragraph": 23,
+          "from": 872,
+          "to": 1018,
+          "match": 0.958
+        },
+        {
+          "start": 3226.54,
+          "end": 3234.96,
+          "paragraph": 23,
+          "from": 1018,
+          "to": 1161,
+          "match": 0.958
+        },
+        {
+          "start": 3234.96,
+          "end": 3244.6,
+          "paragraph": 23,
+          "from": 1161,
+          "to": 1306,
+          "match": 0.958
+        },
+        {
+          "start": 3244.6,
+          "end": 3253.3,
+          "paragraph": 23,
+          "from": 1306,
+          "to": 1428,
+          "match": 1.0
+        },
+        {
+          "start": 3253.3,
+          "end": 3264.77,
+          "paragraph": 23,
+          "from": 1428,
+          "to": 1590,
+          "match": 0.958
+        },
+        {
+          "start": 3264.77,
+          "end": 3276.91,
+          "paragraph": 23,
+          "from": 1590,
+          "to": 1750,
+          "match": 0.917
+        },
+        {
+          "start": 3276.91,
+          "end": 3290.32,
+          "paragraph": 23,
+          "from": 1750,
+          "to": 1918,
+          "match": 0.958
+        },
+        {
+          "start": 3290.32,
+          "end": 3301.88,
+          "paragraph": 23,
+          "from": 1918,
+          "to": 2064,
+          "match": 0.875
+        },
+        {
+          "start": 3301.88,
+          "end": 3313.31,
+          "paragraph": 23,
+          "from": 2064,
+          "to": 2225,
+          "match": 0.875
+        },
+        {
+          "start": 3313.31,
+          "end": 3323.0,
+          "paragraph": 23,
+          "from": 2225,
+          "to": 2369,
+          "match": 0.917
+        },
+        {
+          "start": 3323.0,
+          "end": 3331.76,
+          "paragraph": 23,
+          "from": 2369,
+          "to": 2522,
+          "match": 0.875
+        },
+        {
+          "start": 3331.76,
+          "end": 3342.09,
+          "paragraph": 23,
+          "from": 2522,
+          "to": 2688,
+          "match": 0.958
+        },
+        {
+          "start": 3342.09,
+          "end": 3350.85,
+          "paragraph": 23,
+          "from": 2688,
+          "to": 2832,
+          "match": 1.0
+        },
+        {
+          "start": 3350.85,
+          "end": 3360.06,
+          "paragraph": 23,
+          "from": 2832,
+          "to": 2976,
+          "match": 0.958
+        },
+        {
+          "start": 3360.06,
+          "end": 3367.46,
+          "paragraph": 23,
+          "from": 2976,
+          "to": 3109,
+          "match": 0.75
+        },
+        {
+          "start": 3367.46,
+          "end": 3378.07,
+          "paragraph": 23,
+          "from": 3109,
+          "to": 3242,
+          "match": 1.0
+        },
+        {
+          "start": 3378.07,
+          "end": 3387.62,
+          "paragraph": 23,
+          "from": 3242,
+          "to": 3371,
+          "match": 0.875
+        },
+        {
+          "start": 3387.62,
+          "end": 3400.79,
+          "paragraph": 23,
+          "from": 3371,
+          "to": 3542,
+          "match": 0.875
+        },
+        {
+          "start": 3400.79,
+          "end": 3414.82,
+          "paragraph": 23,
+          "from": 3542,
+          "to": 3714,
+          "match": 0.833
+        },
+        {
+          "start": 3414.82,
+          "end": 3423.22,
+          "paragraph": 23,
+          "from": 3714,
+          "to": 3841,
+          "match": 0.875
+        },
+        {
+          "start": 3423.22,
+          "end": 3432.66,
+          "paragraph": 23,
+          "from": 3841,
+          "to": 3974,
+          "match": 0.917
+        },
+        {
+          "start": 3432.66,
+          "end": 3443.44,
+          "paragraph": 23,
+          "from": 3974,
+          "to": 4122,
+          "match": 0.833
+        },
+        {
+          "start": 3443.44,
+          "end": 3452.85,
+          "paragraph": 23,
+          "from": 4122,
+          "to": 4277,
+          "match": 0.875
+        },
+        {
+          "start": 3452.85,
+          "end": 3463.43,
+          "paragraph": 23,
+          "from": 4277,
+          "to": 4422,
+          "match": 0.917
+        },
+        {
+          "start": 3463.43,
+          "end": 3473.56,
+          "paragraph": 23,
+          "from": 4422,
+          "to": 4571,
+          "match": 0.917
+        },
+        {
+          "start": 3473.56,
+          "end": 3482.97,
+          "paragraph": 23,
+          "from": 4571,
+          "to": 4706,
+          "match": 0.833
+        },
+        {
+          "start": 3482.97,
+          "end": 3494.77,
+          "paragraph": 23,
+          "from": 4706,
+          "to": 4855,
+          "match": 0.958
+        },
+        {
+          "start": 3494.77,
+          "end": 3504.86,
+          "paragraph": 23,
+          "from": 4855,
+          "to": 5001,
+          "match": 0.875
+        },
+        {
+          "start": 3504.86,
+          "end": 3513.39,
+          "paragraph": 23,
+          "from": 5001,
+          "to": 5142,
+          "match": 0.875
+        },
+        {
+          "start": 3513.39,
+          "end": 3523.47,
+          "paragraph": 23,
+          "from": 5142,
+          "to": 5301,
+          "match": 0.792
+        },
+        {
+          "start": 3523.47,
+          "end": 3531.94,
+          "paragraph": 23,
+          "from": 5301,
+          "to": 5442,
+          "match": 0.875
+        },
+        {
+          "start": 3531.94,
+          "end": 3539.52,
+          "paragraph": 23,
+          "from": 5442,
+          "to": 5587,
+          "match": 0.958
+        },
+        {
+          "start": 3539.52,
+          "end": 3550.88,
+          "paragraph": 24,
+          "from": 0,
+          "to": 132,
+          "match": 0.958
+        },
+        {
+          "start": 3550.88,
+          "end": 3561.56,
+          "paragraph": 24,
+          "from": 132,
+          "to": 267,
+          "match": 0.958
+        },
+        {
+          "start": 3561.56,
+          "end": 3570.76,
+          "paragraph": 24,
+          "from": 267,
+          "to": 397,
+          "match": 0.958
+        },
+        {
+          "start": 3570.76,
+          "end": 3581.28,
+          "paragraph": 24,
+          "from": 397,
+          "to": 543,
+          "match": 0.958
+        },
+        {
+          "start": 3581.28,
+          "end": 3591.09,
+          "paragraph": 24,
+          "from": 543,
+          "to": 684,
+          "match": 1.0
+        },
+        {
+          "start": 3591.09,
+          "end": 3598.61,
+          "paragraph": 24,
+          "from": 684,
+          "to": 822,
+          "match": 0.875
+        },
+        {
+          "start": 3598.61,
+          "end": 3608.12,
+          "paragraph": 24,
+          "from": 822,
+          "to": 966,
+          "match": 1.0
+        },
+        {
+          "start": 3608.12,
+          "end": 3617.11,
+          "paragraph": 24,
+          "from": 966,
+          "to": 1098,
+          "match": 0.917
+        },
+        {
+          "start": 3617.11,
+          "end": 3626.7,
+          "paragraph": 24,
+          "from": 1098,
+          "to": 1255,
+          "match": 1.0
+        },
+        {
+          "start": 3626.7,
+          "end": 3636.53,
+          "paragraph": 24,
+          "from": 1255,
+          "to": 1398,
+          "match": 1.0
+        },
+        {
+          "start": 3636.53,
+          "end": 3645.29,
+          "paragraph": 24,
+          "from": 1398,
+          "to": 1541,
+          "match": 0.818
+        },
+        {
+          "start": 3645.29,
+          "end": 3656.0,
+          "paragraph": 25,
+          "from": 0,
+          "to": 136,
+          "match": 0.875
+        },
+        {
+          "start": 3656.0,
+          "end": 3664.48,
+          "paragraph": 25,
+          "from": 136,
+          "to": 279,
+          "match": 0.917
+        },
+        {
+          "start": 3664.48,
+          "end": 3674.48,
+          "paragraph": 25,
+          "from": 279,
+          "to": 435,
+          "match": 0.917
+        },
+        {
+          "start": 3674.48,
+          "end": 3683.1,
+          "paragraph": 25,
+          "from": 435,
+          "to": 570,
+          "match": 0.875
+        },
+        {
+          "start": 3683.1,
+          "end": 3695.57,
+          "paragraph": 25,
+          "from": 570,
+          "to": 743,
+          "match": 0.875
+        },
+        {
+          "start": 3695.57,
+          "end": 3707.75,
+          "paragraph": 25,
+          "from": 743,
+          "to": 892,
+          "match": 0.833
+        },
+        {
+          "start": 3707.75,
+          "end": 3718.2,
+          "paragraph": 25,
+          "from": 892,
+          "to": 1034,
+          "match": 0.917
+        },
+        {
+          "start": 3718.2,
+          "end": 3729.95,
+          "paragraph": 25,
+          "from": 1034,
+          "to": 1178,
+          "match": 0.917
+        },
+        {
+          "start": 3729.95,
+          "end": 3739.39,
+          "paragraph": 25,
+          "from": 1178,
+          "to": 1312,
+          "match": 0.917
+        },
+        {
+          "start": 3739.39,
+          "end": 3753.0,
+          "paragraph": 25,
+          "from": 1312,
+          "to": 1419,
+          "match": 0.944
+        }
+      ],
+      "unspoken": [
+        {
+          "paragraph": 0,
+          "from": 4410,
+          "to": 4430,
+          "note": "Arbeitsnotiz / editorischer Hinweis · in der Lesung nicht gesprochen"
+        },
+        {
+          "paragraph": 13,
+          "from": 1056,
+          "to": 1076,
+          "note": "Arbeitsnotiz / editorischer Hinweis · in der Lesung nicht gesprochen"
+        },
+        {
+          "paragraph": 22,
+          "from": 3803,
+          "to": 3862,
+          "note": "Arbeitsnotiz / editorischer Hinweis · in der Lesung nicht gesprochen"
         }
       ],
       "landmarks": [
         {
           "label": "Aufbruch",
           "needle": "Den 20.",
-          "time": 8.4,
+          "time": 8.72,
           "cue": 0,
           "paragraph": 0
         },
         {
           "label": "Einsamkeit und Angst",
           "needle": "entsetzlich einsam",
-          "time": 226.75,
-          "cue": 15,
+          "time": 227.18,
+          "cue": 22,
           "paragraph": 0
         },
         {
           "label": "Bei Oberlin",
           "needle": "Oberlin",
-          "time": 314.45,
-          "cue": 20,
+          "time": 314.88,
+          "cue": 30,
           "paragraph": 0
         },
         {
           "label": "Kunstgespräch",
           "needle": "Über Tisch",
-          "time": 1299.26,
-          "cue": 87,
-          "paragraph": 8
+          "time": 1298.41,
+          "cue": 128,
+          "paragraph": 7
         },
         {
           "label": "Leben des Geringsten",
           "needle": "Leben des Geringsten",
-          "time": 1379.0,
-          "cue": 92,
-          "paragraph": 8
+          "time": 1378.9,
+          "cue": 137,
+          "paragraph": 7
         },
         {
           "label": "Medusenhaupt",
           "needle": "Medusenhaupt",
-          "time": 1428.04,
-          "cue": 96,
-          "paragraph": 8
+          "time": 1428.62,
+          "cue": 142,
+          "paragraph": 7
         },
         {
           "label": "Das tote Kind",
           "needle": "Das Kind kam ihm",
-          "time": 2430.13,
-          "cue": 171,
-          "paragraph": 19
+          "time": 2429.65,
+          "cue": 248,
+          "paragraph": 14
         },
         {
           "label": "Schluss",
           "needle": "So lebte er hin",
-          "time": 3747.13,
-          "cue": 264,
-          "paragraph": 31
+          "time": 3747.01,
+          "cue": 381,
+          "paragraph": 25
         }
       ],
-      "editionNote": "Die Lesung nennt „20. Jänner“, der Gutenberg-Text nur „Den 20.“; weitere kleinere Fassungsabweichungen sind möglich. Nach dem Erzählungsende folgen Nachspann und weiteres Material; die Textzuordnung endet bei 1:02:33."
+      "editionNote": "Lesetext: Marburger Büchner Ausgabe digital, emendierter Text (S. 31–49). Die Lesung nennt „20. Jänner“, der Marburger Text nur „Den 20.“. Historische Schreibweisen und editorische Winkelklammern bleiben erhalten; einzelne Wörter können in der Lesung abweichen. Die vollständigen Liedstrophen sind enthalten. Nicht gesprochene Arbeitsnotizen und editorische Hinweise werden gesondert markiert. Nach dem Erzählungsende folgen Nachspann und weiteres Material; die Textzuordnung endet bei 1:02:33."
     },
     "gespraech": {
       "duration": 693.580045,

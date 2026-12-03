@@ -105,3 +105,24 @@ Unter `#fatalismus/brief`, `#fatalismus/vergleich` und `#fatalismus/transfer` er
 ### Der Geschichte folgen
 
 Der feste Beginn führt über `#jakoblenz` (historischer Schriftsteller) zu Oberlin, Büchners *Lenz*, Celans *Gespräch im Gebirg* und *Der Meridian*. `readingOrder` bestimmt die Weiter-/Zurück-Links unabhängig von ergänzenden Filmen, Biografien und Nietzsche-Materialien. Die Startseite erklärt, weshalb Celans Kartenbild zu Lenz’ Herkunft zurückführt, und bietet einen eindeutigen Beginn statt eines gleichrangigen Auswahlprogramms. Das zusätzliche Notizfeld `lenzvorbuechner` verwendet das vorhandene Sicherungsschema.
+
+
+### Marburger Lenz-Lesefassung und Lesefortschritt (3. Dezember 2026)
+
+Der Lenz-Leseraum verwendet den emendierten Text der Marburger Büchner Ausgabe digital, Band 5, S. 31–49. Quelle: `materialien/quellen/lenz-marburg.xml` (TEI-Download der Ausgabe, CC BY-SA 4.0). `python3 scripts/build-lenz-marburg.py` erzeugt daraus die 26 Absätze und Liedstrophen in `materialien/texte.json`. Wortlaut, historische Schreibweisen und editorische Ergänzungen bleiben erhalten; Druckzähler und ursprüngliche Zeilen-/Seitenwechsel entfallen. Quellen- und Lizenzangaben stehen im Leseraum. Eine PDF-Lesefassung ist dort direkt verlinkt.
+
+Die vorhandene Wanja-Mues-MP3 wurde erneut lokal mit whisper.cpp/small auf Deutsch erkannt und gegen die Marburger Fassung abgeglichen. Die Schlussminute wurde wegen einer Erkennungsschleife separat ohne vorherigen Kontext geprüft. Die Audiodatei wurde nicht verändert. `research/hoertext-abgleich.json` dokumentiert Methode, Prüfsummen und Zuordnungsabdeckung. Diese Abdeckung ist ein Wert des automatischen Wortabgleichs und keine Garantie sekundengenauer Synchronität. 24 Wörter je Hörabschnitt; Zeitpositionen innerhalb der ASR-Segmente werden interpoliert. „20. Jänner“ und weitere Fassungsunterschiede sind ausdrücklich ausgewiesen. Nicht gesprochene Arbeitsnotizen und editorische Kommentare werden ohne Abspielmarke dargestellt.
+
+Reproduktion mit lokalen Erkennungsdateien: `python3 scripts/build-listening-sync.py /pfad/zum/abgleich`. Benötigt `lenz-small.json`; optional `ending.json` aus dem Audioausschnitt ab Sekunde 3685. Nicht vorhandene Erkennungsdateien anderer Werke werden übersprungen; deren bestehende Zuordnung bleibt erhalten. MP3, Modell und vollständiges ASR-Zwischenergebnis bleiben ausserhalb des Repositories.
+
+Zwei beschriftete Fortschrittsbalken zeigen unabhängig die Hörposition innerhalb des Erzähltexts und die Leseposition im scrollbaren Textfenster. Ansage und Nachspann zählen nicht zum Hörfortschritt. Freies Scrollen verändert die Hörposition nicht; Schriftgrösse und Fenstergrösse werden bei der Leseposition berücksichtigt.
+
+
+Die Steuerung ist als kompakter Bereich unmittelbar mit dem Lesefenster verbunden: verkleinerter Audioplayer, Auswahl der Textstelle, Suche, Schriftgrösse und schmale Fortschrittsanzeigen. Wiedergabeoptionen sowie Kontext- und Quellenhinweise sind aufklappbar. Der Steuerbereich überlagert den Lesetext nicht.
+
+
+### Lenz: Werk, Diskurse und Entstehung
+
+Unter `#lenz/kontext` steht die Einführung für Maturand*innen mit zwölf direkt anwählbaren Abschnitten. Die Lenz-Seite und der Leseraum verlinken sie. Der vollständige Einführungstext wird durch heutige Aufnahmen von Waldersbach und Strassburg sowie eine anatomische Zeichnung aus Büchners Barben-Arbeit ergänzt; Bildnachweise unterscheiden Aufnahme, historisches Werk und didaktische Verwendung. Bilder stammen aus Patrick Fischers Zurichstories-Seite `Georg B.`; Strassburg-Foto von Michael Streiff. Die neue Datei `assets/buechner-nervensystem-barbe.jpg` ist die dort nachgewiesene anatomische Zeichnung.
+
+Drei zusätzliche Quellen aus dem Büchnerportal dokumentieren Gutzkows Publikationsinteresse (23. Juli 1835), Büchners Schreibplan (Oktober 1835) und die Folgen des Verbots der Deutschen Revue (1. Januar 1836). Die Originalbriefe sind mit kurzen Auszügen und einer Einordnung direkt verlinkt. Forschungsdeutungen, heutige Leitfragen und zeitgenössische Quellen sind ausgewiesen. Das Portal wurde über die vom Nutzer angegebene HTTP-Adresse abgerufen; die HTTPS-Adresse lieferte am Prüftag ein nicht passendes Zertifikat. Es wurde keine Zertifikatsprüfung umgangen. Quellenprüfung: 3. Dezember 2026.

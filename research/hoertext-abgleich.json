@@ -1,10 +1,13 @@
 {
   "lenz": {
-    "referenceWords": 8897,
-    "recognizedWordsWithinText": 8927,
-    "exactNormalizedWordMatches": 8255,
-    "coverage": 0.9278,
-    "minimumCueCoverage": 0.667,
+    "method": "Local whisper.cpp small, German; normalized sequence alignment, word positions interpolated within ASR segments; 24-word reading cues.",
+    "sourceSHA256": "6cb3b055df91a0f7f72c41ee028d4048702ba8e4fdf220cb2a2b9498153626db",
+    "audioSHA256": "b50cbe129669d40abf6ac3de8f37f9699e4ea11c36c00c33152636df1ca9b73e",
+    "referenceWords": 8925,
+    "recognizedWordsWithinText": 8922,
+    "exactNormalizedWordMatches": 8264,
+    "coverage": 0.9259,
+    "minimumCueCoverage": 0.583,
     "longUnmatchedRuns": []
   },
   "gespraech": {
