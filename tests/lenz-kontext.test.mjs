@@ -25,7 +25,7 @@ test('the introduction preserves the historical distinctions and three primary d
 });
 test('the publication workflow includes the new page module',()=>{
  assert.ok(read('index.html').includes('lenz-kontext.js?'));
- assert.ok(read('.github/workflows/pages.yml').includes('listening.js lenz-kontext.js fatalismus.js'));
+ assert.ok(read('.github/workflows/pages.yml').split('\n').some(line=>line.trim().startsWith('cp ')&&line.trim().split(/\s+/).includes('lenz-kontext.js')));
 });
 
 test('exercises link to real passages and keep solutions collapsed by default',()=>{
