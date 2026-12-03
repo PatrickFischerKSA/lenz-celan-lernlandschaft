@@ -24,11 +24,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check content.js && node --check app.js && node --check atlas.js && node --check journeys.js && node --check listening.js && node --check lenz-kontext.js && node --check meridian-kontext.js && node --check celan-kontext.js && node --check fatalismus.js && node --check oberlin.js && node --test tests/*.test.mjs
+      - run: node --check diskursvergleich.js && node --check content.js && node --check app.js && node --check atlas.js && node --check journeys.js && node --check listening.js && node --check lenz-kontext.js && node --check meridian-kontext.js && node --check celan-kontext.js && node --check fatalismus.js && node --check oberlin.js && node --test tests/*.test.mjs
       - name: Prepare site files
         run: |
           mkdir _site
-          cp index.html styles.css app.js content.js atlas.js journeys.js listening.js lenz-kontext.js celan-kontext.js meridian-kontext.js fatalismus.js oberlin.js .nojekyll _site/
+          cp index.html styles.css app.js content.js atlas.js journeys.js listening.js lenz-kontext.js celan-kontext.js meridian-kontext.js diskursvergleich.js fatalismus.js oberlin.js .nojekyll _site/
           cp -R assets materialien _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

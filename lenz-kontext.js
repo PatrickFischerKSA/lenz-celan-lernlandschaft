@@ -79,7 +79,7 @@ function lenzDiscourseExercises(){return `<section id="lenz-kontext-aufgaben" cl
 function lenzContextPage(){return `<div class="wrap lenz-context-page">
  <a class="context-back" href="#lenz">Zu Büchners Lenz</a>
  ${head('Lenz verstehen · Einführung für die Matura','Ein Mensch.<br>Viele Deutungen.','Werk, Entstehung und historische Debatten: eine diskursanalytische Einführung ohne vorausgesetztes Fachwissen.')}
- <div class="context-reading-links"><a href="#leseraum/lenz">Lenz lesen und hören</a><a href="materialien/Lenz_Marburger_Ausgabe_Lesefassung.pdf">Lesefassung als PDF</a><a href="#lenz/kontext/aufgaben">Diskursanalyse am Text üben</a></div>
+ <div class="context-reading-links"><a href="#leseraum/lenz">Lenz lesen und hören</a><a href="materialien/Lenz_Marburger_Ausgabe_Lesefassung.pdf">Lesefassung als PDF</a><a href="#lenz/kontext/aufgaben">Diskursanalyse am Text üben</a><a href="#spuren/diskursvergleich">Alle drei Werke diskursanalytisch vergleichen</a></div>
  <div class="context-layout">
   <nav class="context-contents" aria-label="Inhalt der Einführung"><p>Im Text</p>${lenzContextSections.map(([id,title])=>`<a href="#lenz/kontext/${id}">${title}</a>`).join('')}</nav>
   <article class="context-article" aria-label="Werk und Entstehung diskursanalytisch einordnen">
