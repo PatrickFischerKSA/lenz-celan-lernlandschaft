@@ -41,3 +41,41 @@ test('comparison is reachable from every introduction, workshop and reader and s
  assert.ok(read('.github/workflows/pages.yml').split('\n').some(l=>l.trim().startsWith('cp ')&&l.split(/\s+/).includes('diskursvergleich.js')));
  for(const phrase of ['1778','1835','1959/1960','1960','nicht gleichgesetzt','Gegenbelege','400–500 Wörter','belastete Zuschreibung','keine kritische Edition'])assert.ok(html.includes(phrase),phrase);
 });
+test('digital workshop gives every work the same four editable comparison questions',()=>{
+ const ids=vm.runInContext('discourseComparisonFieldIds',ctx);
+ assert.equal(ids.length,15);
+ assert.equal(new Set(ids).size,15);
+ for(const id of ids){
+  assert.ok(ctx.fields[id]);
+  assert.equal(html.split(`data-field="${id}"`).length,2,id);
+  assert.ok(ctx.journal().includes(`data-field="${id}"`));
+ }
+ assert.equal(ctx.valid({schema:1,app:'durchs-gebirg',fields:{diskursvergleich:'Vorhandene Schlussfassung',vergleich_lenz_stimme:'L1',vergleich_geschichte:'1778 / 1835'},checks:{}}),true);
+ for(const id of ['werkstatt','einordnung','gegenprobe']){
+  assert.ok(html.includes(`href="#spuren/diskursvergleich/${id}"`));
+  assert.ok(html.includes(`id="diskursvergleich-${id}"`));
+ }
+});
+test('digital progress reflects notes instead of awarding completion or correctness',()=>{
+ const progress=vm.runInContext('discourseComparisonProgress',ctx);
+ assert.equal(progress({}).filled,0);
+ assert.equal(progress({vergleich_lenz_stimme:' \n\t',diskursvergleich:''}).filled,0);
+ const partial=progress({vergleich_lenz_stimme:'L1: Stimme',diskursvergleich:'Eine eigene These.\nMit Gegenbeleg.'});
+ assert.equal(partial.filled,2);
+ assert.equal(partial.total,15);
+ assert.equal(partial.words,5);
+ assert.equal(progress(Object.fromEntries(Array.from(vm.runInContext('discourseComparisonFieldIds',ctx),id=>[id,'Notiz']))).filled,15);
+});
+test('restoring saved answers also restores displayed progress and word count',()=>{
+ const nodes={};
+ for(const id of vm.runInContext('discourseComparisonFieldIds',ctx))nodes['j-'+id]={dataset:{field:id},value:''};
+ nodes['comparison-progress']={value:0};nodes['comparison-progress-label']={textContent:''};nodes['comparison-word-count']={textContent:''};
+ ctx.document={getElementById:id=>nodes[id]};
+ ctx.main={querySelectorAll:selector=>selector==='[data-field]'?Object.values(nodes).filter(n=>n.dataset):[]};
+ ctx.state={fields:{vergleich_lenz_stimme:'L1',diskursvergleich:'These mit Beleg'},checks:{}};
+ ctx.updateCount=()=>{};
+ vm.runInContext(read('app.js').split('\n').find(l=>l.startsWith('function restoreFields()'))+';restoreFields();',ctx);
+ assert.equal(nodes['comparison-progress'].value,2);
+ assert.equal(nodes['comparison-progress-label'].textContent,'2 von 15 Feldern enthalten Notizen');
+ assert.equal(nodes['comparison-word-count'].textContent,'3 Wörter · Ziel für die Schlussfassung: 400–500');
+});
