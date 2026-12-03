@@ -36,7 +36,7 @@ async function loadListeningReader(expected){
    </div>
    <div class="reader-layout listening-layout">
     <article class="reader-panel listening-panel" id="reader-panel" aria-label="${escapeHTML(meta.title)}: Mitlesetext" tabindex="0">${listeningParagraphs(paragraphs,data)}</article>
-    <aside class="reader-aside">${expected==='lenz'?'<p class="reader-context-link"><a href="#lenz/kontext">Lenz verstehen: Werk, Diskurse und Entstehung</a></p>':''}${task(expected==='lenz'?'Wie verändern Satzrhythmus und Mues’ Vortrag deine Wahrnehmung von Lenz’ Krise?':'Wie unterscheiden sich Erzählen, Anrede und Antwort in Zischlers Vortrag?','<p>Wähle eine Textstelle. Notiere Hörzeitpunkt und Absatz, beschreibe ein hörbares Detail und prüfe seine Wirkung am Wortlaut. Unterscheide Vortrag und Text.</p>',meta.field,false)}
+    <aside class="reader-aside">${expected==='lenz'?'<p class="reader-context-link"><a href="#lenz/kontext">Lenz verstehen: Werk, Diskurse und Entstehung</a><a href="#lenz/kontext/aufgaben">Am Text üben</a></p>':''}${task(expected==='lenz'?'Wie verändern Satzrhythmus und Mues’ Vortrag deine Wahrnehmung von Lenz’ Krise?':'Wie unterscheiden sich Erzählen, Anrede und Antwort in Zischlers Vortrag?','<p>Wähle eine Textstelle. Notiere Hörzeitpunkt und Absatz, beschreibe ein hörbares Detail und prüfe seine Wirkung am Wortlaut. Unterscheide Vortrag und Text.</p>',meta.field,false)}
      <p class="source">Jede Zeitangabe am Text spielt die zugehörige Passage ab. Unter „Wiedergabe“ kannst du das Mitführen ausschalten und unabhängig vom Ton weiterlesen.</p>
      <details class="listening-source-note"><summary>Kontext: Autor und Text</summary>${departureExplanation(expected==='lenz'?'lenz':'celan')}</details><details class="listening-source-note"><summary>Textfassung, Quellen & Downloads</summary><p class="source listening-edition">${escapeHTML(data.editionNote)} ${escapeHTML(listeningDataCache.precisionNote)}</p><p class="source">Lesung: ${escapeHTML(readingRecordings[expected].voice)} · ${escapeHTML(readingRecordings[expected].duration)} Minuten.</p>${source([releaseBase+readingRecordings[expected].file,'MP3 öffnen / herunterladen'])}${editionSources}</details>
      ${readerWeave(expected)}
@@ -84,4 +84,14 @@ function initListeningReader(id,data,root){
  paint();paintReading();
  const entry=location.hash.split('/')[2],anchors={lenz:{anfang:0,oberlin:2,kunst:3,medusa:5,kind:6,schluss:7},gespraech:{anfang:0,natur:2,sprache:5,gedaechtnis:6,kerze:7}};
  const bookmark=anchors[id]?.[entry];if(bookmark!==undefined)seek(data.landmarks[bookmark].time,false);
+ else if(id==='lenz'){
+  const paragraphMatch=/^absatz([1-9]\d*)$/.exec(entry||'');
+  let cue;
+  if(paragraphMatch)cue=data.cues.find(c=>c.paragraph===Number(paragraphMatch[1])-1);
+  else if(entry==='pflicht'){
+   const needle='Nach dem Essen nahm ihn Kaufmann bei Seite.',pi=textData.lenz.findIndex(p=>p.includes(needle)),at=pi>=0?textData.lenz[pi].indexOf(needle):-1;
+   cue=data.cues.find(c=>c.paragraph===pi&&c.from<=at&&at<c.to);
+  }
+  if(cue)seek(cue.start,false);
+ }
 }
