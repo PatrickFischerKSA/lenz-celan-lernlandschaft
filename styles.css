@@ -180,3 +180,5 @@
 @media(max-width:760px){.origin-task .task-answer{position:static}.origin-task .task-reading-text{max-height:42vh}.origin-task textarea{min-height:300px}}
 
 .reader-panel .passage-task-link{display:block;margin:12px 0 6px;font:14px/1.5 var(--sans);color:var(--accent);text-underline-offset:3px}
+
+.passage-task-links{display:block;margin-top:16px;padding-top:8px;border-top:1px solid var(--line)}.reader-panel .passage-task-links .passage-task-link{margin:6px 0;font:14px/1.5 var(--sans)}
