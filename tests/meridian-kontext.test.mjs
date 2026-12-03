@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const ctx=vm.createContext({});
-vm.runInContext(read('content.js')+'\n'+read('meridian-kontext.js')+'\nthis.page=meridianContextPage;this.sections=meridianContextSections;this.tasks=meridianDiscourseTasks;this.fields=fields;this.journal=pages.journal;',ctx);
+vm.runInContext(read('content.js')+'\n'+read('task-texte.js')+'\n'+read('meridian-kontext.js')+'\nthis.page=meridianContextPage;this.sections=meridianContextSections;this.tasks=meridianDiscourseTasks;this.fields=fields;this.journal=pages.journal;',ctx);
 const html=ctx.page(),paragraphs=JSON.parse(read('materialien/texte.json')).meridian;
 test('Meridian tasks link to real passages and solutions begin collapsed',()=>{
  assert.equal(ctx.tasks.length,6);

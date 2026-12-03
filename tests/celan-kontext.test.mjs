@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const ctx=vm.createContext({});
-vm.runInContext(read('content.js')+'\n'+read('lenz-kontext.js')+'\n'+read('celan-kontext.js')+'\nthis.page=celanContextPage;this.sections=celanContextSections;this.tasks=celanDiscourseTasks;this.fields=fields;this.journal=pages.journal;',ctx);
+vm.runInContext(read('content.js')+'\n'+read('task-texte.js')+'\n'+read('lenz-kontext.js')+'\n'+read('celan-kontext.js')+'\nthis.page=celanContextPage;this.sections=celanContextSections;this.tasks=celanDiscourseTasks;this.fields=fields;this.journal=pages.journal;',ctx);
 const html=ctx.page();
 const sync=JSON.parse(read('materialien/hoertext-sync.json')).recordings.gespraech;
 const paragraphs=sync.text;

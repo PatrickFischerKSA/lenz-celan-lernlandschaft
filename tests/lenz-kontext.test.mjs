@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const ctx=vm.createContext({});
-vm.runInContext(read('content.js')+'\n'+read('lenz-kontext.js')+'\nthis.contextPage=lenzContextPage;this.sections=lenzContextSections;this.tasks=lenzDiscourseTasks;this.fields=fields;this.journal=pages.journal;',ctx);
+vm.runInContext(read('content.js')+'\n'+read('task-texte.js')+'\n'+read('lenz-kontext.js')+'\nthis.contextPage=lenzContextPage;this.sections=lenzContextSections;this.tasks=lenzDiscourseTasks;this.fields=fields;this.journal=pages.journal;',ctx);
 const html=ctx.contextPage();
 test('each introduction navigation link reaches one actual section',()=>{
  assert.equal(ctx.sections.length,13);
