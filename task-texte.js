@@ -78,11 +78,11 @@ const taskTextPassages={
    {
     "reader": "lenz",
     "paragraph": 8,
-    "start": 1234,
-    "end": 2334,
-    "text": "Ich verlange in allem Leben, Möglichkeit des Daseins, und dann ist's gut; wir haben dann nicht zu fragen, ob es schön, ob es häßlich ist, das Gefühl, daß Was geschaffen sey, Leben habe, stehe über diesen Beiden, und sey das einzige Kriterium in Kunstsachen. Übrigens begegne es uns nur selten, in Shakespeare finden wir es und in den Volksliedern tönt es einem ganz, in Göthe manchmal entgegen. Alles Übrige kann man ins Feuer werfen. Die Leute können auch keinen Hundsstall zeichnen. Da wolle man idealistische Gestalten, aber Alles, was ich davon gesehen, sind Holzpuppen. Dieser Idealismus ist die schmählichste Verachtung der menschlichen Natur. Man versuche es einmal und senke sich in das Leben des Geringsten und gebe es wieder, in den Zuckungen, den Andeutungen, dem ganzen feinen, kaum bemerkten Mienenspiel; er hätte dergleichen versucht im „Hofmeister“ und den „Soldaten.“ Es sind die prosaischsten Menschen unter der Sonne; aber die Gefühlsader ist in fast allen Menschen gleich, nur ist die Hülle mehr oder weniger dicht, durch die sie brechen muß. Man muß nur Aug und Ohren dafür haben.",
+    "start": 5913,
+    "end": 7114,
+    "text": "Nach dem Essen nahm ihn Kaufmann bei Seite. Er hatte Briefe von Lenzens Vater erhalten, sein Sohn sollte zurück, ihn unterstützen. Kaufmann sagte ihm, wie er sein Leben hier verschleudre, unnütz verliere, er solle sich ein Ziel stecken und dergleichen mehr. Lenz fuhr ihn an: Hier weg, weg! nach Haus? Toll werden dort? Du weißt, ich kann es nirgends aushalten, als da herum, in der Gegend, wenn ich nicht manchmal auf einen Berg könnte und die Gegend sehen könnte; und dann wieder herunter in's Haus, durch den Garten gehn, und zum Fenster hineinsehen. Ich würde toll! toll! Laßt mich doch in Ruhe! Nur ein bischen Ruhe, jetzt wo es mir ein wenig wohl wird! Weg? Ich verstehe das nicht, mit den zwei Worten ist die Welt verhunzt. Jeder hat was nöthig; wenn er ru〈h〉en kann, was könnt' er mehr haben! Immer steigen, ringen und so in Ewigkeit Alles was der Augenblick giebt, wegwerfen und immer darben, um einmal zu genießen; dürsten, während einem helle Quellen über den Weg springen. Es ist mir jetzt erträglich, und da will ich bleiben; warum? warum? Eben weil es mir wohl ist; was will mein Vater? Kann er mir geben? Unmöglich! Laßt mich in Ruhe. Er wurde heftig, Kaufmann ging, Lenz war verstimmt.",
     "before": true,
-    "after": true
+    "after": false
    },
    {
     "reader": "lenz",
