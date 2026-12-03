@@ -56,7 +56,7 @@ function initListeningReader(id,data,root){
  root.addEventListener('change',()=>requestAnimationFrame(paintReading));root.addEventListener('input',()=>requestAnimationFrame(paintReading));
  const resize=new ResizeObserver(()=>{if(!panel.isConnected){resize.disconnect();return;}paintReading();});resize.observe(panel);resize.observe(toolbar);panel.querySelectorAll('p').forEach(p=>resize.observe(p));
  activeListeningSession?.dispose?.();
- let current=-1;activeListeningSession={id,player,data,dispose:()=>resize.disconnect()};
+ let current=-1,restoringPosition=false;activeListeningSession={id,player,data,dispose:()=>resize.disconnect()};
  function paint(force=false){
   if(!player.isConnected)return;
   const time=player.currentTime,index=listeningCueAt(data.cues,time,data.contentEnd);
@@ -68,7 +68,7 @@ function initListeningReader(id,data,root){
   current=index;if(index<0)return;
   const el=root.querySelector(`[data-listening-text="${index}"]`);el.classList.add('listening-active');el.setAttribute('aria-current','true');
   status.textContent=`${data.prefix}${data.cues[index].paragraph+1} · ${listeningTime(time)}`;
-  if(follow.checked||force){const top=panel.scrollTop+el.getBoundingClientRect().top-panel.getBoundingClientRect().top-panel.clientHeight*.22;panel.scrollTo({top:Math.max(0,top),behavior:'instant'});}
+  if(!restoringPosition&&(follow.checked||force)){const top=panel.scrollTop+el.getBoundingClientRect().top-panel.getBoundingClientRect().top-panel.clientHeight*.22;panel.scrollTo({top:Math.max(0,top),behavior:'instant'});}
  }
  function seek(time,autoplay=true){
   const target=Math.max(data.contentStart,Math.min(time,data.contentEnd-.1));
@@ -83,6 +83,7 @@ function initListeningReader(id,data,root){
  follow.addEventListener('change',()=>{if(follow.checked)paint(true);});root.querySelector('#listening-current').addEventListener('click',()=>paint(true));
  paint();paintReading();
  const entry=location.hash.split('/')[2],anchors={lenz:{anfang:0,oberlin:2,kunst:3,medusa:5,kind:6,schluss:7},gespraech:{anfang:0,natur:2,sprache:5,gedaechtnis:6,kerze:7}};
+ if(entry==='weiter'){restoringPosition=true;if(restoreReaderPosition(id,()=>{paint();paintReading();requestAnimationFrame(()=>{restoringPosition=false;});}))return;restoringPosition=false;}
  const bookmark=anchors[id]?.[entry];if(bookmark!==undefined)seek(data.landmarks[bookmark].time,false);
  else if(id==='lenz'||id==='gespraech'){
   const paragraphMatch=/^absatz([1-9]\d*)$/.exec(entry||'');
