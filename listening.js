@@ -9,7 +9,7 @@ function listeningParagraphs(paragraphs,data){return paragraphs.map((p,pi)=>{
  const chunks=data.cues.map((c,i)=>({c,i})).filter(({c})=>c.paragraph===pi);
  const notes=(data.unspoken||[]).filter(c=>c.paragraph===pi).map(c=>({c,note:true}));
  const body=[...chunks,...notes].sort((a,b)=>a.c.from-b.c.from).map(({c,i,note})=>note?`<span class="listening-cue listening-unspoken"><span class="cue-note">${escapeHTML(c.note)}</span><span class="cue-words">${escapeHTML(p.slice(c.from,c.to))}</span></span>`:`<span class="listening-cue" id="listening-cue-${i}" data-listening-text="${i}"><button type="button" class="cue-time" data-listening-seek="${i}" aria-label="Passage ${data.prefix}${pi+1} ab ${listeningTime(c.start)} abspielen">${listeningTime(c.start)}</button><span class="cue-words">${escapeHTML(p.slice(c.from,c.to))}</span></span>`).join('');
- return `<p id="${data.prefix}${pi+1}"><span class="para-id" aria-label="Absatz ${pi+1}">${data.prefix}${pi+1}</span><span class="para-text">${body}</span></p>`;
+ return `<p id="${data.prefix}${pi+1}"><span class="para-id" aria-label="Absatz ${pi+1}">${data.prefix}${pi+1}</span><span class="para-text">${body}</span>${data.prefix==='G'&&pi===6?'<a class="passage-task-link" href="#gespraech/herkunft/aufgabe">Aufgabe zu Celans Herkunft und Sprache</a>':''}</p>`;
 }).join('');}
 async function loadListeningReader(expected){
  const root=document.getElementById('reader-content');if(!root)return;
