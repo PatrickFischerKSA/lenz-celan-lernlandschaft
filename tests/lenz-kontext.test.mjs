@@ -37,7 +37,7 @@ test('exercises link to real passages and keep solutions collapsed by default',(
   assert.ok(html.includes(`href="#leseraum/lenz/${t.entry}"`));
   assert.ok(ctx.fields[t.field]);
   assert.ok(html.includes(`data-field="${t.field}"`));
-  assert.ok(ctx.journal().includes(`data-field="${t.field}"`));
+  assert.ok(ctx.journal().includes(`data-note-field="${t.field}"`));
  }
  assert.equal((html.match(/<details class="context-solution">/g)||[]).length,6);
  assert.ok(!html.includes('<details class="context-solution" open'));

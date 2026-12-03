@@ -27,7 +27,7 @@ test('Celan introduction navigation and tasks resolve to their own sections',()=
 test('Celan answers preserve existing Lenz answers and remain exportable',()=>{
  const app=read('app.js');vm.runInContext(app.slice(app.indexOf('function validState'),app.indexOf('\ntry{'))+';this.valid=validState;',ctx);
  assert.equal(ctx.valid({schema:1,app:'durchs-gebirg',fields:{frage:'Alt',lenzdiskurs1:'Vorhanden',celandiskurs4:'Eigene Beobachtung'},checks:{}}),true);
- for(const t of ctx.tasks){assert.ok(ctx.fields[t.field]);assert.ok(html.includes(`data-field="${t.field}"`));assert.ok(ctx.journal().includes(`data-field="${t.field}"`));}
+ for(const t of ctx.tasks){assert.ok(ctx.fields[t.field]);assert.ok(html.includes(`data-field="${t.field}"`));assert.ok(ctx.journal().includes(`data-note-field="${t.field}"`));}
 });
 test('context, sources and comparison distinguish historical evidence from interpretation',()=>{
  for(const phrase of ['keine tatsächlichen Eigenschaften','keine einheitliche Erfahrung','kein bestimmtes Lager','keine textkritische Edition','späterer Rückblick','Adorno','1959','1960'])assert.ok(html.includes(phrase),phrase);

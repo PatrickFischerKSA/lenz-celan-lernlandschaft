@@ -16,7 +16,7 @@ test('the museum explorer preserves all 25 verified object pages and 26 images',
 test('each theme remains browsable and notes share the existing journal schema',()=>{
  for(const theme of o.oberlinThemes){vm.runInContext(`oberlinGroup=${JSON.stringify(theme.id)}`,ctx);const list=o.oberlinVisible();assert.ok(list.length);assert.ok(list.every(x=>x.group===theme.id));}
  const html=o.oberlinCollections();assert.ok(html.includes('1778'));assert.ok(html.includes('Sie zeigen Oberlins spätere Arbeit'));
- assert.ok(html.includes('data-field="oberlinobjekte"'));assert.ok(o.pages.journal().includes('data-field="oberlinobjekte"'));
+ assert.ok(html.includes('data-field="oberlinobjekte"'));assert.ok(o.pages.journal().includes('data-note-field="oberlinobjekte"'));
  vm.runInContext(app.slice(app.indexOf('function validState'),app.indexOf('\ntry{'))+';this.validate=validState;',ctx);
  assert.equal(ctx.validate({schema:1,app:'durchs-gebirg',fields:{frage:'Eine vorhandene Frage',oberlinobjekte:'Eine neue Beobachtung'},checks:{'0':true}}),true);
 });

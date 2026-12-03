@@ -73,7 +73,7 @@ test('the closing task is reachable from the explanation and writes to the commo
  assert.ok(task.includes('href="#leseraum/meridian/herkunft"'));
  assert.ok(task.includes('href="#leseraum/meridian/kreis"'));
  assert.ok(task.includes('data-field="meridianschluss"'));
- assert.ok(a.pages.journal().includes('data-field="meridianschluss"'));
+ assert.ok(a.pages.journal().includes('data-note-field="meridianschluss"'));
 });
 
 
@@ -83,5 +83,5 @@ test('the story starts with the historical Lenz and continues from Oberlin throu
  for(const [from,to] of [['jakoblenz','elsass'],['elsass','lenz'],['lenz','gespraech'],['gespraech','meridian']])assert.ok(a.pagination(from).includes('href="#'+to+'"><small>Weiter</small>'));
  const home=a.learningStations();assert.ok(home.includes('href="#jakoblenz"'));assert.ok(!home.includes('Wo möchtest du weiterlesen?'));
  assert.ok(a.pages.jakoblenz().includes('data-field="lenzvorbuechner"'));
- assert.ok(a.pages.journal().includes('data-field="lenzvorbuechner"'));
+ assert.ok(a.pages.journal().includes('data-note-field="lenzvorbuechner"'));
 });

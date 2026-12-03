@@ -32,14 +32,14 @@ test('comparison notes coexist with all previous exercise answers in export and 
  assert.equal(ctx.valid({schema:1,app:'durchs-gebirg',fields:{lenzdiskurs1:'L',celandiskurs1:'G',meridiandiskurs1:'M',diskursvergleich:'Vergleich'},checks:{}}),true);
  assert.ok(ctx.fields.diskursvergleich);
  assert.ok(html.includes('data-field="diskursvergleich"'));
- assert.ok(ctx.journal().includes('data-field="diskursvergleich"'));
+ assert.ok(ctx.journal().includes('data-note-field="diskursvergleich"'));
 });
 test('comparison is reachable from every introduction, workshop and reader and shipped to Pages',()=>{
  for(const page of ['lenzContextPage()','celanContextPage()','meridianContextPage()','pages.spuren()'])assert.ok(vm.runInContext(page,ctx).includes('#spuren/diskursvergleich'),page);
  assert.ok(read('app.js').includes('Vergleichsaufgabe zu allen drei Werken'));
  assert.ok(read('index.html').includes('diskursvergleich.js?'));
  assert.ok(read('.github/workflows/pages.yml').split('\n').some(l=>l.trim().startsWith('cp ')&&l.split(/\s+/).includes('diskursvergleich.js')));
- for(const phrase of ['1778','1835','1959/1960','1960','nicht gleichgesetzt','Was spricht dafür?','Schreibe zum Schluss','belastete Zuschreibung','keine kritische Edition'])assert.ok(html.includes(phrase),phrase);
+ for(const phrase of ['1778','1835','1959/1960','1960','nicht gleichgesetzt','Was spricht dafür?','Schreibe zum Schluss','vermeintlich selbstverständlichen Zuschreibungen','keine kritische Edition'])assert.ok(html.includes(phrase),phrase);
 });
 test('digital workshop gives every work the same four editable comparison questions',()=>{
  const ids=vm.runInContext('discourseComparisonFieldIds',ctx);
@@ -48,7 +48,7 @@ test('digital workshop gives every work the same four editable comparison questi
  for(const id of ids){
   assert.ok(ctx.fields[id]);
   assert.equal(html.split(`data-field="${id}"`).length,2,id);
-  assert.ok(ctx.journal().includes(`data-field="${id}"`));
+  assert.ok(ctx.journal().includes(`data-note-field="${id}"`));
  }
  assert.equal(ctx.valid({schema:1,app:'durchs-gebirg',fields:{diskursvergleich:'Vorhandene Schlussfassung',vergleich_lenz_stimme:'L1',vergleich_geschichte:'1778 / 1835'},checks:{}}),true);
  for(const id of ['vergleich','einordnung','einwaende']){
@@ -73,7 +73,7 @@ test('restoring saved answers also restores displayed progress and word count',(
  ctx.document={getElementById:id=>nodes[id]};
  ctx.main={querySelectorAll:selector=>selector==='[data-field]'?Object.values(nodes).filter(n=>n.dataset):[]};
  ctx.state={fields:{vergleich_lenz_stimme:'L1',diskursvergleich:'These mit Beleg'},checks:{}};
- ctx.updateCount=()=>{};
+ ctx.updateCount=()=>{};ctx.updateJournalEntries=()=>{};
  vm.runInContext(read('app.js').split('\n').find(l=>l.startsWith('function restoreFields()'))+';restoreFields();',ctx);
  assert.equal(nodes['comparison-progress'].value,2);
  assert.equal(nodes['comparison-progress-label'].textContent,'2 von 15 Feldern enthalten Notizen');

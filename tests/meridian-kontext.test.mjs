@@ -21,7 +21,7 @@ test('Meridian tasks link to real passages and solutions begin collapsed',()=>{
 test('Meridian answers register for the notebook and preserve prior backups',()=>{
  const app=read('app.js');vm.runInContext(app.slice(app.indexOf('function validState'),app.indexOf('\ntry{'))+';this.valid=validState;',ctx);
  assert.equal(ctx.valid({schema:1,app:'durchs-gebirg',fields:{frage:'Alt',meridiandiskurs4:'Eigene Beobachtung'},checks:{}}),true);
- for(const t of ctx.tasks){assert.ok(ctx.fields[t.field]);assert.ok(html.includes(`data-field="${t.field}"`));assert.ok(ctx.journal().includes(`data-field="${t.field}"`));}
+ for(const t of ctx.tasks){assert.ok(ctx.fields[t.field]);assert.ok(html.includes(`data-field="${t.field}"`));assert.ok(ctx.journal().includes(`data-note-field="${t.field}"`));}
 });
 test('Meridian introduction is reachable and packaged for publication',()=>{
  assert.ok(vm.runInContext('pages.meridian()',ctx).includes('#meridian/kontext'));

@@ -32,7 +32,7 @@ test('new journal fields remain compatible with saved work and progress requires
  assert.deepEqual(Array.from(f.fatalProgress(fields)),[true,true,false]);
  fields.fataltransfer3='  ';assert.equal(f.fatalProgress(fields)[2],false);
  fields.fataltransfer3='Antwort 3';assert.equal(f.fatalProgress(fields)[2],true);
- for(const key of Object.keys(fields).filter(k=>k.startsWith('fatal')))assert.ok(f.pages.journal().includes(`data-field="${key}"`));
+ for(const key of Object.keys(fields).filter(k=>k.startsWith('fatal')))assert.ok(f.pages.journal().includes(`data-note-field="${key}"`));
  assert.equal(ctx.validate({...saved,fields:{...fields,unknownFatalField:'x'}}),false);
 });
 test('every new Meridian deep link resolves to a real paragraph in the unchanged text',()=>{
