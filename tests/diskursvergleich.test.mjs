@@ -79,3 +79,36 @@ test('restoring saved answers also restores displayed progress and word count',(
  assert.equal(nodes['comparison-progress-label'].textContent,'2 von 15 Feldern enthalten Notizen');
  assert.equal(nodes['comparison-word-count'].textContent,'3 Wörter · Ziel für die Schlussfassung: 400–500');
 });
+test('every inline excerpt is an exact identified slice of the existing reading text',()=>{
+ const excerpts=vm.runInContext('discourseComparisonExcerpts',ctx);
+ for(const [reader,dimensions] of Object.entries(excerpts)){
+  const paragraphs=reader==='gespraech'?sync.gespraech.text:texts[reader];
+  for(const dimension of ['stimme','norm','form','grenze']){
+   assert.ok(dimensions[dimension].length>0,reader+' '+dimension);
+   for(const q of dimensions[dimension]){
+    const original=paragraphs[q.paragraph-1];
+    assert.equal(q.text,original.slice(q.start,q.end));
+    assert.ok(q.text.trim().length>0);
+    assert.equal(q.before,q.start>0);
+    assert.equal(q.after,q.end<original.length);
+   }
+  }
+ }
+});
+test('all twelve comparison inputs display their matching passages in the same card',()=>{
+ const workshop=vm.runInContext('discourseComparisonWorkshop()',ctx);
+ const cards=Array.from(workshop.matchAll(/<article><h4>[\s\S]*?<\/article>/g),m=>m[0]);
+ assert.equal(cards.length,12);
+ const excerpts=vm.runInContext('discourseComparisonExcerpts',ctx);
+ for(const [dimension] of vm.runInContext('discourseComparisonDimensions',ctx))for(const p of ctx.passages){
+  const id='vergleich_'+p.reader+'_'+dimension;
+  const card=cards.find(c=>c.includes(`data-field="${id}"`));assert.ok(card,id);
+  for(const q of excerpts[p.reader][dimension]){
+   const escaped=q.text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+   assert.ok(card.includes(escaped),id);
+   assert.ok(card.includes(`href="#leseraum/${p.reader}/absatz${q.paragraph}"`));
+  }
+  assert.ok(card.indexOf('comparison-excerpts')<card.indexOf(`data-field="${id}"`));
+ }
+ assert.equal((html.match(/class="comparison-cross-references"/g)||[]).length,3);
+});
